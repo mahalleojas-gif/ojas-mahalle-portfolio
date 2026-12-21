@@ -15,9 +15,9 @@
 <meta name="claude:search" content="Richly designed interactive portfolio for a senior data quality and ETL automation engineer. Features a bento stat grid, animated before/after impact panel, an interactive Lakehouse QA & Reconciliation Workbench with lakehouse scale metrics, an 11-dimension quality coverage matrix, a validation-suite explorer, intraday Power BI 3-way reconciliation and a 16-rule suppression engine breakdown, a bronze/silver/gold medallion pipeline visual, project case-study cards, a skills matrix, education and an experience timeline. Resembles a premium SaaS analytics product page or a data-engineering case-study site.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
-:root{--bg:#f6f7fb;--fg:#0b1220;--mut:#55607a;--card:rgba(255,255,255,.88);--bd:rgba(15,23,42,.09);--bd-hi:rgba(59,108,240,.32);--ac:#2563eb;--ac2:#7c3aed;--ac3:#db2777;--ok:#059669;--wr:#d97706;--er:#dc2626;--br:#b4793f;--sv:#94a3b8;--lh:#0d9488;--gd:#c8921e;--spec:rgba(255,255,255,.9);--shadow:0 18px 42px -22px rgba(15,23,42,.18);--ease:cubic-bezier(.16,1,.3,1);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#050811;--fg:#edf1f9;--mut:#8f9bb8;--card:rgba(12,18,34,.78);--bd:rgba(255,255,255,.08);--bd-hi:rgba(255,255,255,.19);--ac:#6f93ff;--ac2:#a78bfa;--ac3:#f472b6;--ok:#34d399;--wr:#fbbf24;--er:#f87171;--br:#c99662;--sv:#b6c0d6;--lh:#2dd4bf;--gd:#e8c25f;--spec:rgba(255,255,255,.06);--shadow:0 24px 64px -24px rgba(0,0,0,.78);color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#050811;--fg:#edf1f9;--mut:#8f9bb8;--card:rgba(12,18,34,.78);--bd:rgba(255,255,255,.08);--bd-hi:rgba(255,255,255,.19);--ac:#6f93ff;--ac2:#a78bfa;--ac3:#f472b6;--ok:#34d399;--wr:#fbbf24;--er:#f87171;--br:#c99662;--sv:#b6c0d6;--lh:#2dd4bf;--gd:#e8c25f;--spec:rgba(255,255,255,.06);--shadow:0 24px 64px -24px rgba(0,0,0,.78);color-scheme:dark}
+:root{--bg:#f8fafc;--fg:#0b1220;--mut:#526079;--card:rgba(255,255,255,.92);--bd:rgba(15,23,42,.09);--bd-hi:rgba(13,148,136,.35);--ac:#2563eb;--ac2:#0d9488;--ac3:#db2777;--ok:#059669;--wr:#d97706;--er:#dc2626;--br:#b4793f;--sv:#94a3b8;--lh:#0d9488;--gd:#c8921e;--spec:rgba(255,255,255,.95);--shadow:0 16px 38px -22px rgba(15,23,42,.15);--ease:cubic-bezier(.16,1,.3,1);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0e14;--fg:#f1f5f9;--mut:#94a3b8;--card:#131822;--bd:#232c3d;--bd-hi:rgba(45,212,191,.36);--ac:#60a5fa;--ac2:#2dd4bf;--ac3:#f472b6;--ok:#34d399;--wr:#fbbf24;--er:#fb7185;--br:#c99662;--sv:#b6c0d6;--lh:#2dd4bf;--gd:#e8c25f;--spec:rgba(255,255,255,.05);--shadow:0 22px 54px -26px rgba(0,0,0,.78);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b0e14;--fg:#f1f5f9;--mut:#94a3b8;--card:#131822;--bd:#232c3d;--bd-hi:rgba(45,212,191,.36);--ac:#60a5fa;--ac2:#2dd4bf;--ac3:#f472b6;--ok:#34d399;--wr:#fbbf24;--er:#fb7185;--br:#c99662;--sv:#b6c0d6;--lh:#2dd4bf;--gd:#e8c25f;--spec:rgba(255,255,255,.05);--shadow:0 22px 54px -26px rgba(0,0,0,.78);color-scheme:dark}
 html{scroll-padding-top:70px;scroll-behavior:smooth}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:15.5px/1.62 "Inter","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden;position:relative}
@@ -35,7 +35,7 @@ nav .lk a:hover{color:var(--fg)}
 nav .lk a:hover::after{transform:scaleX(1)}
 .brand{font-weight:800;font-size:15px;letter-spacing:-.02em;background:linear-gradient(90deg,var(--lh),var(--ac));-webkit-background-clip:text;background-clip:text;color:transparent}
 section{padding:48px 0;position:relative}
-h1{font-size:clamp(42px,7.5vw,70px);line-height:1.01;margin:12px 0 10px;letter-spacing:-.038em;font-weight:800;background:linear-gradient(125deg,var(--fg) 38%,var(--ac) 85%,var(--lh) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{font-size:clamp(34px,5vw,50px);line-height:1.06;margin:12px 0 8px;letter-spacing:-.032em;font-weight:800;background:linear-gradient(115deg,var(--fg) 46%,var(--ac) 84%,var(--lh) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 h2{font-size:clamp(24px,3.5vw,32px);margin:0 0 8px;letter-spacing:-.022em;font-weight:800}
 .eyebrow{color:var(--ac);font-weight:750;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase}
 .hero-pill{display:inline-flex;align-items:center;gap:8px;padding:5px 13px;border-radius:99px;border:1px solid color-mix(in srgb,var(--lh) 35%,var(--bd));background:color-mix(in srgb,var(--lh) 9%,var(--card));color:var(--lh);font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;box-shadow:inset 0 1px 0 var(--spec)}
@@ -87,8 +87,10 @@ table{width:100%;border-collapse:collapse;font-size:13.5px}th,td{padding:9px 7px
 .proj{transition:transform .28s var(--ease),box-shadow .28s var(--ease),border-color .22s var(--ease)}.proj:hover{transform:translateY(-4px);border-color:var(--bd-hi)}
 .n{color:var(--mut);font-size:13px}
 input[type=range]{width:100%;accent-color:var(--ac)}
-.cta{background:linear-gradient(120deg,var(--ac),var(--ac2) 60%,var(--ac3));border-radius:28px;padding:48px 30px;text-align:center;color:#fff}
-.cta h2{color:#fff}.cta p{color:#eef0ff}
+.cta{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--bd);border-radius:24px;padding:48px 30px;text-align:center;color:var(--fg);box-shadow:inset 0 1px 0 var(--spec),var(--shadow)}
+.cta::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--lh) 0 25%,var(--ac) 25% 50%,var(--gd) 50% 75%,var(--ac3) 75% 100%)}
+.cta::after{content:"";position:absolute;inset:auto -10% -50% -10%;height:180px;background:radial-gradient(50% 100% at 50% 100%,color-mix(in srgb,var(--lh) 14%,transparent),color-mix(in srgb,var(--ac) 10%,transparent) 45%,transparent 75%);pointer-events:none}
+.cta h2{color:var(--fg);position:relative}.cta p{color:var(--mut);position:relative;margin-bottom:20px}.cta .btn{position:relative}
 .badge{display:flex;gap:10px;align-items:center;padding:12px;border-radius:14px;border:1px solid var(--bd);background:var(--card)}
 .skillcat{margin-bottom:16px}.skillcat .l{display:block;margin-bottom:6px}
 .cursor-glow{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(320px at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--ac2) 20%,transparent),transparent 70%)}
@@ -337,22 +339,22 @@ input[type=range]{width:100%;accent-color:var(--ac)}
 <div class="g" style="grid-template-columns:repeat(auto-fit,minmax(190px,1fr))" id="suites"></div>
 <div id="suiteDetail" class="suite-detail detail-extra"></div>
 </div>
-<div class="pn" id="p2">
-<p class="eyebrow" style="margin:0 0 2px">Intraday Power BI 3-Way Reconciliation &amp; Data Consistency Engine</p>
+<div class="pn" id="p2" style="--tabc:var(--ac)">
+<p class="eyebrow" style="margin:0 0 2px;color:var(--ac)">Intraday Power BI 3-Way Reconciliation &amp; Data Consistency Engine</p>
 <p class="n" style="margin:0 0 12px">90+ Scheduled Runs · Hours → Minutes</p>
 <p class="n" style="margin:0 0 14px">Continuous automated testing of live, dynamically updating Power BI dashboards without false-positive refresh alerts.</p>
 <svg viewBox="-15 0 675 150" style="width:100%;max-width:560px;display:block;margin:4px auto 10px">
 <path d="M94,75 H286" stroke="var(--bd)" stroke-width="2" fill="none"/>
 <path d="M354,75 H546" stroke="var(--bd)" stroke-width="2" fill="none"/>
 <circle r="4" fill="var(--ac)"><animateMotion dur="2.2s" repeatCount="indefinite" path="M94,75 H286"/></circle>
-<circle r="4" fill="var(--ac2)"><animateMotion dur="2.2s" begin="0.5s" repeatCount="indefinite" path="M94,75 H286"/></circle>
+<circle r="4" fill="var(--lh)"><animateMotion dur="2.2s" begin="0.5s" repeatCount="indefinite" path="M94,75 H286"/></circle>
 <circle r="4" fill="var(--ac)"><animateMotion dur="2.2s" repeatCount="indefinite" path="M354,75 H546"/></circle>
-<circle r="4" fill="var(--ac2)"><animateMotion dur="2.2s" begin="0.5s" repeatCount="indefinite" path="M354,75 H546"/></circle>
-<circle cx="60" cy="75" r="34" fill="var(--card)" stroke="var(--ac)" stroke-width="3"/><text x="60" y="81" text-anchor="middle" font-size="20">☁️</text>
+<circle r="4" fill="var(--lh)"><animateMotion dur="2.2s" begin="0.5s" repeatCount="indefinite" path="M354,75 H546"/></circle>
+<circle cx="60" cy="75" r="34" fill="var(--card)" stroke="var(--lh)" stroke-width="2.5"/><text x="60" y="81" text-anchor="middle" font-size="20">☁️</text>
 <text x="60" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">Salesforce</text><text x="60" y="141" text-anchor="middle" font-size="9" fill="var(--mut)">SFDC baseline</text>
-<circle cx="320" cy="75" r="34" fill="var(--card)" stroke="var(--ac2)" stroke-width="3"/><text x="320" y="81" text-anchor="middle" font-size="20">🗄️</text>
+<circle cx="320" cy="75" r="34" fill="var(--card)" stroke="var(--ac)" stroke-width="2.5"/><text x="320" y="81" text-anchor="middle" font-size="20">🗄️</text>
 <text x="320" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">Gold Marts</text><text x="320" y="141" text-anchor="middle" font-size="9" fill="var(--mut)">Databricks Spark SQL</text>
-<circle cx="580" cy="75" r="34" fill="var(--card)" stroke="var(--ac3)" stroke-width="3"/><text x="580" y="81" text-anchor="middle" font-size="20">📊</text>
+<circle cx="580" cy="75" r="34" fill="var(--card)" stroke="var(--gd)" stroke-width="2.5"/><text x="580" y="81" text-anchor="middle" font-size="20">📊</text>
 <text x="580" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">Power BI</text><text x="580" y="141" text-anchor="middle" font-size="9" fill="var(--mut)">20+ live dashboards</text>
 </svg>
 <div class="g g2" style="align-items:center;margin-top:4px"><div><button class="btn p" id="simBtn">▶ Simulate Intraday Refresh</button><p class="n" id="simStatus" style="margin-top:10px">Click to watch the pipeline poll, reconcile &amp; alert — live.</p></div><svg id="spark" viewBox="0 0 260 70" style="max-width:260px;display:block;margin:auto"></svg></div>
@@ -378,25 +380,25 @@ input[type=range]{width:100%;accent-color:var(--ac)}
 <div><div style="font-size:20px">🛡️</div><b style="display:block;color:var(--ac);font-size:17px">0 False Positives</b><span class="n">Eliminated false-positive variance alerts across refreshes</span></div>
 </div>
 </div>
-<div class="pn" id="p3">
-<p class="eyebrow" style="margin:0 0 2px">Daily Reconciliation &amp; 16-Rule Suppression Engine</p>
+<div class="pn" id="p3" style="--tabc:var(--gd)">
+<p class="eyebrow" style="margin:0 0 2px;color:var(--gd)">Daily Reconciliation &amp; 16-Rule Suppression Engine</p>
 <p class="n" style="margin:0 0 12px">70+ Daily Reports · 3 FTE Full-Day → Minutes</p>
 <p class="n" style="margin:0 0 14px">Automated daily financial report reconciliation that replaced a full-day, 3-person manual vendor-team effort and delivers email validation reports in minutes.</p>
 <svg viewBox="-15 0 675 150" style="width:100%;max-width:560px;display:block;margin:4px auto 10px">
 <path d="M94,75 H286" stroke="var(--bd)" stroke-width="2" fill="none"/>
 <path d="M354,75 H546" stroke="var(--bd)" stroke-width="2" fill="none"/>
-<circle r="4" fill="var(--ac)"><animateMotion dur="2.2s" repeatCount="indefinite" path="M94,75 H286"/></circle>
-<circle r="4" fill="var(--ac2)"><animateMotion dur="2.2s" begin="0.5s" repeatCount="indefinite" path="M94,75 H286"/></circle>
-<circle r="4" fill="var(--ac)"><animateMotion dur="2.2s" repeatCount="indefinite" path="M354,75 H546"/></circle>
-<circle r="4" fill="var(--ac2)"><animateMotion dur="2.2s" begin="0.5s" repeatCount="indefinite" path="M354,75 H546"/></circle>
-<circle cx="60" cy="75" r="34" fill="var(--card)" stroke="var(--ac)" stroke-width="3"/><text x="60" y="81" text-anchor="middle" font-size="20">📥</text>
+<circle r="4" fill="var(--gd)"><animateMotion dur="2.2s" repeatCount="indefinite" path="M94,75 H286"/></circle>
+<circle r="4" fill="var(--ok)"><animateMotion dur="2.2s" begin="0.5s" repeatCount="indefinite" path="M94,75 H286"/></circle>
+<circle r="4" fill="var(--gd)"><animateMotion dur="2.2s" repeatCount="indefinite" path="M354,75 H546"/></circle>
+<circle r="4" fill="var(--ok)"><animateMotion dur="2.2s" begin="0.5s" repeatCount="indefinite" path="M354,75 H546"/></circle>
+<circle cx="60" cy="75" r="34" fill="var(--card)" stroke="var(--gd)" stroke-width="2.5"/><text x="60" y="81" text-anchor="middle" font-size="20">📥</text>
 <text x="60" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">70+ Daily Reports</text><text x="60" y="141" text-anchor="middle" font-size="9" fill="var(--mut)">960K+ raw cell diffs</text>
-<circle cx="320" cy="75" r="34" fill="var(--card)" stroke="var(--ac2)" stroke-width="3"/><text x="320" y="81" text-anchor="middle" font-size="20">🧩</text>
+<circle cx="320" cy="75" r="34" fill="var(--card)" stroke="var(--lh)" stroke-width="2.5"/><text x="320" y="81" text-anchor="middle" font-size="20">🧩</text>
 <text x="320" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">Suppression Engine</text><text x="320" y="141" text-anchor="middle" font-size="9" fill="var(--mut)">16 active rules</text>
-<circle cx="580" cy="75" r="34" fill="var(--card)" stroke="var(--ac3)" stroke-width="3"/><text x="580" y="81" text-anchor="middle" font-size="20">📧</text>
+<circle cx="580" cy="75" r="34" fill="var(--card)" stroke="var(--ok)" stroke-width="2.5"/><text x="580" y="81" text-anchor="middle" font-size="20">📧</text>
 <text x="580" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">Output &amp; Alert</text><text x="580" y="141" text-anchor="middle" font-size="9" fill="var(--mut)">Emailed in minutes</text>
 </svg>
-<div style="margin:16px 0"><p class="eyebrow" style="margin:0 0 8px">Live Suppression Simulator</p><div class="g g2"><svg id="dn3" width="150" height="150" viewBox="0 0 100 100" style="margin:auto;display:block"></svg><div><p class="n" style="margin:0 0 6px">Rules active: <b id="rn3">16</b> / 16</p><input type="range" id="rs3" min="0" max="16" value="16"><div id="lg3" style="margin-top:10px"><div class="skel"></div><div class="skel" style="width:70%"></div></div><p style="margin-top:10px"><button class="btn p" id="simBtn3">▶ Run Suppression Pass</button></p></div></div>
+<div style="margin:16px 0"><p class="eyebrow" style="margin:0 0 8px;color:var(--gd)">Live Suppression Simulator</p><div class="g g2"><svg id="dn3" width="150" height="150" viewBox="0 0 100 100" style="margin:auto;display:block"></svg><div><p class="n" style="margin:0 0 6px">Rules active: <b id="rn3">16</b> / 16</p><input type="range" id="rs3" min="0" max="16" value="16" style="accent-color:var(--gd)"><div id="lg3" style="margin-top:10px"><div class="skel"></div><div class="skel" style="width:70%"></div></div><p style="margin-top:10px"><button class="btn p" id="simBtn3">▶ Run Suppression Pass</button></p></div></div>
 <div class="rlwrap" id="rlwrap3"><div id="runlog3" style="margin-top:10px"></div></div></div>
 <div class="detail-extra">
 <p class="eyebrow" style="margin:18px 0 10px">What Was Validated &amp; Filtered</p>
@@ -419,31 +421,31 @@ input[type=range]{width:100%;accent-color:var(--ac)}
 <div><div style="font-size:20px">🎯</div><b style="display:block;color:var(--ac);font-size:17px">960K+ Cells Triaged</b><span class="n">16 active rules isolating genuine issues from approved noise</span></div>
 </div>
 </div>
-<div class="pn" id="p4">
-<p class="eyebrow" style="margin:0 0 2px">BFSI Domain &amp; Regulatory Assurance</p>
+<div class="pn" id="p4" style="--tabc:var(--ac3)">
+<p class="eyebrow" style="margin:0 0 2px;color:var(--ac3)">BFSI Domain &amp; Regulatory Assurance</p>
 <h3 style="margin:2px 0 2px;font-size:19px">Jocata AML/CDD Compliance Mart Audit</h3>
 <p class="n" style="margin:0 0 14px">3-Way RDS Reconciliation · Zero Variance Gate</p>
 <div class="g" style="grid-template-columns:repeat(auto-fit,minmax(140px,1fr));margin-bottom:16px">
-<div class="mini"><b>4.6M+</b><span>Customer Keys Audited</span></div>
-<div class="mini"><b>16</b><span>Loan Origination Channels</span></div>
-<div class="mini"><b>0</b><span>Duplicate Keys</span></div>
-<div class="mini"><b>+10.37%</b><span>Completeness Lift</span></div>
-<div class="mini"><b>115</b><span>Anomalies Flagged</span></div>
-<div class="mini"><b>36</b><span>Mart-to-Source Gaps</span></div>
+<div class="mini"><b style="color:var(--ac3)">4.6M+</b><span>Customer Keys Audited</span></div>
+<div class="mini"><b style="color:var(--ac3)">16</b><span>Loan Origination Channels</span></div>
+<div class="mini"><b style="color:var(--ok)">0</b><span>Duplicate Keys</span></div>
+<div class="mini"><b style="color:var(--ok)">+10.37%</b><span>Completeness Lift</span></div>
+<div class="mini"><b style="color:var(--gd)">115</b><span>Anomalies Flagged</span></div>
+<div class="mini"><b style="color:var(--gd)">36</b><span>Mart-to-Source Gaps</span></div>
 </div>
-<div class="callout" style="margin-bottom:16px"><b style="font-size:13.5px">Why This Compliance Work Mattered</b><p class="n" style="margin:6px 0 0">Under India's PMLA &amp; RBI KYC/AML directions, lenders must file a Cash Transaction Report for cash activity ≥₹10L and a Suspicious Transaction Report within 7 working days of any red flag. Bad data here doesn't just fail a test — it risks a missed regulatory filing, or buries real risk under false-positive alerts the compliance team has to chase by hand.</p></div>
+<div class="callout" style="margin-bottom:16px;border-left-color:var(--ac3);background:color-mix(in srgb,var(--ac3) 7%,transparent)"><b style="font-size:13.5px">Why This Compliance Work Mattered</b><p class="n" style="margin:6px 0 0">Under India's PMLA &amp; RBI KYC/AML directions, lenders must file a Cash Transaction Report for cash activity ≥₹10L and a Suspicious Transaction Report within 7 working days of any red flag. Bad data here doesn't just fail a test — it risks a missed regulatory filing, or buries real risk under false-positive alerts the compliance team has to chase by hand.</p></div>
 <svg viewBox="-15 0 675 150" style="width:100%;max-width:560px;display:block;margin:4px auto 10px">
 <path d="M94,75 H286" stroke="var(--bd)" stroke-width="2" fill="none"/>
 <path d="M354,75 H546" stroke="var(--bd)" stroke-width="2" fill="none"/>
-<circle r="4" fill="var(--ac)"><animateMotion dur="2.2s" repeatCount="indefinite" path="M94,75 H286"/></circle>
-<circle r="4" fill="var(--ac2)"><animateMotion dur="2.2s" begin="0.5s" repeatCount="indefinite" path="M94,75 H286"/></circle>
-<circle r="4" fill="var(--ac)"><animateMotion dur="2.2s" repeatCount="indefinite" path="M354,75 H546"/></circle>
-<circle r="4" fill="var(--ac2)"><animateMotion dur="2.2s" begin="0.5s" repeatCount="indefinite" path="M354,75 H546"/></circle>
-<circle cx="60" cy="75" r="34" fill="var(--card)" stroke="var(--ac)" stroke-width="3"/><text x="60" y="81" text-anchor="middle" font-size="20">🏦</text>
+<circle r="4" fill="var(--ac3)"><animateMotion dur="2.2s" repeatCount="indefinite" path="M94,75 H286"/></circle>
+<circle r="4" fill="var(--lh)"><animateMotion dur="2.2s" begin="0.5s" repeatCount="indefinite" path="M94,75 H286"/></circle>
+<circle r="4" fill="var(--ac3)"><animateMotion dur="2.2s" repeatCount="indefinite" path="M354,75 H546"/></circle>
+<circle r="4" fill="var(--lh)"><animateMotion dur="2.2s" begin="0.5s" repeatCount="indefinite" path="M354,75 H546"/></circle>
+<circle cx="60" cy="75" r="34" fill="var(--card)" stroke="var(--lh)" stroke-width="2.5"/><text x="60" y="81" text-anchor="middle" font-size="20">🏦</text>
 <text x="60" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">LOS &amp; LMS Sources</text><text x="60" y="141" text-anchor="middle" font-size="9" fill="var(--mut)">4 lending systems</text>
-<circle cx="320" cy="75" r="34" fill="var(--card)" stroke="var(--ac2)" stroke-width="3"/><text x="320" y="81" text-anchor="middle" font-size="20">🗄️</text>
+<circle cx="320" cy="75" r="34" fill="var(--card)" stroke="var(--gd)" stroke-width="2.5"/><text x="320" y="81" text-anchor="middle" font-size="20">🗄️</text>
 <text x="320" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">Gold Compliance Mart</text><text x="320" y="141" text-anchor="middle" font-size="9" fill="var(--mut)">Databricks</text>
-<circle cx="580" cy="75" r="34" fill="var(--card)" stroke="var(--ac3)" stroke-width="3"/><text x="580" y="81" text-anchor="middle" font-size="20">🔎</text>
+<circle cx="580" cy="75" r="34" fill="var(--card)" stroke="var(--ac3)" stroke-width="2.5"/><text x="580" y="81" text-anchor="middle" font-size="20">🔎</text>
 <text x="580" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">Jocata AML/CDD Engine</text><text x="580" y="141" text-anchor="middle" font-size="9" fill="var(--mut)">3-way reconciled</text>
 </svg>
 <div class="g g2" style="align-items:center;margin-top:4px"><div><button class="btn p" id="simBtn4">▶ Simulate Compliance Audit Run</button><p class="n" id="simStatus4" style="margin-top:10px">Click to watch the 3-way audit run across all platforms.</p></div><div></div></div>
@@ -548,10 +550,11 @@ input[type=range]{width:100%;accent-color:var(--ac)}
 <div class="badge reveal"><svg width="26" height="26" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6" fill="url(#gb1)"/><path d="M8 14l-2.5 7L12 18l6.5 3L16 14" fill="url(#gb1)" opacity=".55"/><path d="M9.5 9l1.8 1.8L14.5 7" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b style="font-size:13.5px">Databricks Fundamentals</b></div></div>
 </div></section>
 
-<section id="contact"><div class="cta reveal"><h2>Let's talk</h2><p>Hiring for data quality or ETL automation?</p>
-<a class="btn" style="background:#fff;color:var(--ac);border:0" href="mailto:mahalleojas@gmail.com">Email me</a>
-<a class="btn" style="background:transparent;color:#fff;border-color:#ffffff55" href="https://www.linkedin.com/in/ojas-mahalle/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-<a class="btn" style="background:transparent;color:#fff;border-color:#ffffff55" href="https://github.com/mahalleojas-gif" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+<section id="contact"><div class="cta reveal"><h2>Let's talk</h2><p>Interested in Lakehouse data quality, BI observability, or ETL automation?</p>
+<div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+<a class="btn p" href="mailto:mahalleojas@gmail.com">Email me</a>
+<a class="btn" href="https://www.linkedin.com/in/ojas-mahalle/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a class="btn" href="https://github.com/mahalleojas-gif" target="_blank" rel="noopener noreferrer">GitHub</a></div></div>
 <p class="n" style="text-align:center;margin-top:18px">All dashboard data on this page is synthetic. No employer data is shown.</p></section>
 </div>
 <button id="open-vault-fab" class="vault-fab" title="Open Sanitized 548-Defect &amp; RCA Vault">🔍 DEFECT &amp; RCA VAULT · 548</button>
