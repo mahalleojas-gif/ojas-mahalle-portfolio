@@ -6,45 +6,70 @@
 <meta property="og:description" content="Interactive Data QA Portfolio: 4,000+ Lakehouse tables, 70+ daily reports, 20+ Power BI dashboards, live simulators &amp; 548-finding sanitized RCA vault.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mahalleojas-gif.github.io/ojas-mahalle-portfolio/">
+<meta property="og:image" content="https://mahalleojas-gif.github.io/ojas-mahalle-portfolio/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ojas Mahalle — Interactive Data QA &amp; Lakehouse Portfolio">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mahalleojas-gif.github.io/ojas-mahalle-portfolio/og-image.png">
 <meta name="claude:search" content="Richly designed interactive portfolio for a senior data quality and ETL automation engineer. Features a bento stat grid, animated before/after impact panel, an interactive Lakehouse QA & Reconciliation Workbench with lakehouse scale metrics, an 11-dimension quality coverage matrix, a validation-suite explorer, intraday Power BI 3-way reconciliation and a 16-rule suppression engine breakdown, a bronze/silver/gold medallion pipeline visual, project case-study cards, a skills matrix, education and an experience timeline. Resembles a premium SaaS analytics product page or a data-engineering case-study site.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
-:root{--bg:#f3f5fb;--fg:#0e1526;--mut:#5a6584;--card:#ffffffd9;--bd:#e2e6f2;--ac:#3b6cf0;--ac2:#8a4dff;--ac3:#ff5fa8;--ok:#10a569;--wr:#e2922a;--er:#e0433a;--br:#b4793f;--sv:#9aa6bd;--lh:#0d9488;--gd:#d8a73b;--shadow:0 20px 50px -24px rgba(30,45,90,.25);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#070b16;--fg:#eaeefb;--mut:#9aa6c8;--card:#121a30d9;--bd:#232e4d;--ac:#6f93ff;--ac2:#a981ff;--ac3:#ff7db8;--ok:#34d399;--wr:#f5b53f;--er:#ff6b62;--br:#c99662;--sv:#b6c0d6;--lh:#2dd4bf;--gd:#e8c25f;--shadow:0 20px 60px -20px rgba(0,0,0,.6);color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#070b16;--fg:#eaeefb;--mut:#9aa6c8;--card:#121a30d9;--bd:#232e4d;--ac:#6f93ff;--ac2:#a981ff;--ac3:#ff7db8;--ok:#34d399;--wr:#f5b53f;--er:#ff6b62;--br:#c99662;--sv:#b6c0d6;--lh:#2dd4bf;--gd:#e8c25f;--shadow:0 20px 60px -20px rgba(0,0,0,.6);color-scheme:dark}
+:root{--bg:#f6f7fb;--fg:#0b1220;--mut:#55607a;--card:rgba(255,255,255,.88);--bd:rgba(15,23,42,.09);--bd-hi:rgba(59,108,240,.32);--ac:#2563eb;--ac2:#7c3aed;--ac3:#db2777;--ok:#059669;--wr:#d97706;--er:#dc2626;--br:#b4793f;--sv:#94a3b8;--lh:#0d9488;--gd:#c8921e;--spec:rgba(255,255,255,.9);--shadow:0 18px 42px -22px rgba(15,23,42,.18);--ease:cubic-bezier(.16,1,.3,1);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#050811;--fg:#edf1f9;--mut:#8f9bb8;--card:rgba(12,18,34,.78);--bd:rgba(255,255,255,.08);--bd-hi:rgba(255,255,255,.19);--ac:#6f93ff;--ac2:#a78bfa;--ac3:#f472b6;--ok:#34d399;--wr:#fbbf24;--er:#f87171;--br:#c99662;--sv:#b6c0d6;--lh:#2dd4bf;--gd:#e8c25f;--spec:rgba(255,255,255,.06);--shadow:0 24px 64px -24px rgba(0,0,0,.78);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#050811;--fg:#edf1f9;--mut:#8f9bb8;--card:rgba(12,18,34,.78);--bd:rgba(255,255,255,.08);--bd-hi:rgba(255,255,255,.19);--ac:#6f93ff;--ac2:#a78bfa;--ac3:#f472b6;--ok:#34d399;--wr:#fbbf24;--er:#f87171;--br:#c99662;--sv:#b6c0d6;--lh:#2dd4bf;--gd:#e8c25f;--spec:rgba(255,255,255,.06);--shadow:0 24px 64px -24px rgba(0,0,0,.78);color-scheme:dark}
 html{scroll-padding-top:70px;scroll-behavior:smooth}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;overflow-x:hidden;position:relative}
-.bgfx{content:"";position:fixed;inset:-10% -10% auto -10%;height:70vh;z-index:-1;background:radial-gradient(40% 50% at 15% 10%,color-mix(in srgb,var(--ac) 28%,transparent),transparent),radial-gradient(35% 45% at 85% 25%,color-mix(in srgb,var(--ac2) 24%,transparent),transparent),radial-gradient(30% 40% at 55% 0%,color-mix(in srgb,var(--ac3) 14%,transparent),transparent);filter:blur(40px);transform:translateZ(0);will-change:transform;pointer-events:none}
-.grid-fx{position:fixed;inset:0;z-index:-2;background-image:radial-gradient(color-mix(in srgb,var(--fg) 14%,transparent) 1px,transparent 1px);background-size:26px 26px;mask-image:radial-gradient(70% 60% at 50% 0%,#000,transparent);opacity:.5}
-.w{max-width:1100px;margin:auto;padding:0 20px}
-nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 78%,transparent);border-bottom:1px solid var(--bd)}
-nav .w{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;gap:10px}
-nav a{color:var(--mut);text-decoration:none;font-weight:600;font-size:14px}
+body{margin:0;background:var(--bg);color:var(--fg);font:15.5px/1.62 "Inter","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden;position:relative}
+.bgfx{content:"";position:fixed;inset:-14% -10% auto -10%;height:78vh;z-index:-1;background:radial-gradient(30% 42% at 62% 8%,color-mix(in srgb,var(--lh) 16%,transparent),transparent 72%),radial-gradient(28% 40% at 76% 18%,color-mix(in srgb,var(--ac) 16%,transparent),transparent 72%),radial-gradient(24% 36% at 88% 12%,color-mix(in srgb,var(--gd) 11%,transparent),transparent 72%),radial-gradient(26% 38% at 96% 24%,color-mix(in srgb,var(--ac3) 12%,transparent),transparent 72%);filter:blur(52px);transform:translate3d(0,0,0);will-change:transform;pointer-events:none;animation:auroraDrift 20s ease-in-out infinite alternate}
+@keyframes auroraDrift{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-2.5%,1.5%,0) scale(1.04)}}
+.grid-fx{position:fixed;inset:0;z-index:-2;background-image:radial-gradient(color-mix(in srgb,var(--fg) 13%,transparent) 1px,transparent 1px);background-size:28px 28px;mask-image:radial-gradient(80% 62% at 50% 0%,#000 10%,transparent 85%);opacity:.34;pointer-events:none}
+.w{max-width:1100px;margin:auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);background:color-mix(in srgb,var(--bg) 76%,transparent);border-bottom:1px solid var(--bd)}
+nav .w{display:flex;align-items:center;justify-content:space-between;padding:12px 22px;gap:10px}
+nav a{color:var(--mut);text-decoration:none;font-weight:600;font-size:13.5px;letter-spacing:-.005em;transition:color .2s var(--ease)}
 nav .lk{display:flex;gap:18px;flex-wrap:wrap}
-.brand{font-weight:800;background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent}
-section{padding:44px 0;position:relative}
-h1{font-size:clamp(38px,7.5vw,68px);line-height:1.02;margin:10px 0;letter-spacing:-.03em;background:linear-gradient(100deg,var(--fg) 10%,var(--ac) 55%,var(--ac2) 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
-h2{font-size:clamp(24px,3.5vw,32px);margin:0 0 6px;letter-spacing:-.01em}
-.eyebrow{color:var(--ac);font-weight:800;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase}
-.sub{color:var(--mut);margin:0 0 22px;max-width:640px}
-.card{background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
-.g{display:grid;gap:16px}.g3{grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}.g5{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}.g2{grid-template-columns:1.2fr .9fr}
+nav .lk a{position:relative;padding:4px 0}
+nav .lk a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;border-radius:99px;background:linear-gradient(90deg,var(--lh),var(--ac));transform:scaleX(0);transform-origin:left;transition:transform .28s var(--ease)}
+nav .lk a:hover{color:var(--fg)}
+nav .lk a:hover::after{transform:scaleX(1)}
+.brand{font-weight:800;font-size:15px;letter-spacing:-.02em;background:linear-gradient(90deg,var(--lh),var(--ac));-webkit-background-clip:text;background-clip:text;color:transparent}
+section{padding:48px 0;position:relative}
+h1{font-size:clamp(42px,7.5vw,70px);line-height:1.01;margin:12px 0 10px;letter-spacing:-.038em;font-weight:800;background:linear-gradient(125deg,var(--fg) 38%,var(--ac) 85%,var(--lh) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(24px,3.5vw,32px);margin:0 0 8px;letter-spacing:-.022em;font-weight:800}
+.eyebrow{color:var(--ac);font-weight:750;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase}
+.hero-pill{display:inline-flex;align-items:center;gap:8px;padding:5px 13px;border-radius:99px;border:1px solid color-mix(in srgb,var(--lh) 35%,var(--bd));background:color-mix(in srgb,var(--lh) 9%,var(--card));color:var(--lh);font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;box-shadow:inset 0 1px 0 var(--spec)}
+.hero-dot{width:7px;height:7px;border-radius:50%;background:var(--lh);box-shadow:0 0 0 0 color-mix(in srgb,var(--lh) 60%,transparent);animation:pulseDot 2.2s ease-out infinite}
+@keyframes pulseDot{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--lh) 55%,transparent)}70%{box-shadow:0 0 0 7px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.hero-stagger{opacity:0;transform:translateY(14px);animation:riseIn .7s var(--ease) forwards}
+.hero-stagger.d1{animation-delay:.04s}.hero-stagger.d2{animation-delay:.1s}.hero-stagger.d3{animation-delay:.16s}.hero-stagger.d4{animation-delay:.22s}.hero-stagger.d5{animation-delay:.28s}
+@keyframes riseIn{to{opacity:1;transform:none}}
+.pillar-rule{display:flex;width:190px;height:3px;border-radius:99px;overflow:hidden;margin:10px 0 14px;opacity:.92}
+.pillar-rule i{flex:1;display:block}
+.sub{color:var(--mut);margin:0 0 20px;max-width:650px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:20px;box-shadow:inset 0 1px 0 var(--spec),var(--shadow);transition:border-color .25s var(--ease),transform .28s var(--ease),box-shadow .28s var(--ease)}
+.g{display:grid;gap:14px}.g3{grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}.g5{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}.g2{grid-template-columns:1.2fr .9fr}
 @media(max-width:760px){.g2{grid-template-columns:1fr}}
 @media(max-width:640px){nav .lk{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:12px}nav .lk::-webkit-scrollbar{display:none}nav a{white-space:nowrap}}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:99px;border:1px solid var(--bd);background:var(--card);color:var(--fg);text-decoration:none;font:700 14px inherit;cursor:pointer;transition:transform .15s}
-.btn:hover{transform:translateY(-2px)}.btn.p{background:linear-gradient(90deg,var(--ac),var(--ac2));color:#fff;border:0;box-shadow:0 10px 30px -10px color-mix(in srgb,var(--ac) 70%,transparent)}
-.btn svg{width:16px;height:16px}
-.chip{display:inline-flex;align-items:center;padding:4px 12px;border-radius:99px;font-size:12px;font-weight:600;border:1px solid var(--bd);color:var(--mut);margin:2px 4px 2px 0;background:color-mix(in srgb,var(--card) 60%,transparent)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:99px;border:1px solid var(--bd);background:var(--card);color:var(--fg);text-decoration:none;font:650 13.5px inherit;cursor:pointer;box-shadow:inset 0 1px 0 var(--spec);transition:transform .22s var(--ease),border-color .2s var(--ease),box-shadow .22s var(--ease),background .2s var(--ease)}
+.btn:hover{transform:translateY(-2px);border-color:var(--bd-hi)}
+.btn:active{transform:translateY(0) scale(.975)}
+.btn.p{background:linear-gradient(120deg,var(--ac),var(--ac2));color:#fff;border:0;box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 10px 28px -10px color-mix(in srgb,var(--ac) 65%,transparent)}
+.btn.p:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 14px 34px -10px color-mix(in srgb,var(--ac) 80%,transparent)}
+.btn svg{width:15px;height:15px}
+.chip{display:inline-flex;align-items:center;padding:4px 11px;border-radius:99px;font-size:11.5px;font-weight:600;border:1px solid var(--bd);color:var(--mut);margin:2px 4px 2px 0;background:color-mix(in srgb,var(--card) 72%,transparent);box-shadow:inset 0 1px 0 var(--spec);transition:border-color .2s var(--ease),color .2s var(--ease)}
+.chip:hover{border-color:var(--bd-hi);color:var(--fg)}
 .kcard{position:relative;overflow:hidden}
-.kcard i.glow{position:absolute;inset:auto auto -30px -30px;width:90px;height:90px;border-radius:50%;background:var(--ac);opacity:.18;filter:blur(18px)}
-.k{font-size:32px;font-weight:800;color:var(--ac);letter-spacing:-.02em}
-.l{font-size:13px;color:var(--mut);font-weight:600}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
-.tabs button{padding:9px 16px;border-radius:99px;border:1px solid var(--bd);background:transparent;color:var(--fg);cursor:pointer;font:700 13px inherit;transition:.15s}
-.tabs button.on{background:linear-gradient(90deg,var(--ac),var(--ac2));color:#fff;border-color:transparent}
-.pn{display:none;animation:fade .4s}@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.kcard:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--kc,var(--ac)) 45%,var(--bd))}
+.kcard i.glow{position:absolute;inset:auto auto -36px -36px;width:96px;height:96px;border-radius:50%;background:var(--kc,var(--ac));opacity:.16;filter:blur(22px);pointer-events:none}
+.k{font-size:31px;font-weight:800;color:var(--fg);letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1.15}
+.kcard .l{margin-top:4px}
+.l{font-size:12.5px;color:var(--mut);font-weight:600}
+.tabs{display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px;padding:4px;border-radius:99px;border:1px solid var(--bd);background:color-mix(in srgb,var(--bg) 55%,var(--card))}
+.tabs button{padding:8px 15px;border-radius:99px;border:1px solid transparent;background:transparent;color:var(--mut);cursor:pointer;font:650 12.5px inherit;transition:all .22s var(--ease)}
+.tabs button:hover{color:var(--fg)}
+.tabs button.on{background:linear-gradient(120deg,var(--ac),var(--ac2));color:#fff;box-shadow:0 6px 18px -6px color-mix(in srgb,var(--ac) 65%,transparent)}
+.pn{display:none;animation:fade .38s var(--ease)}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .pn.on{display:block}
 .row{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:14px}.row b{min-width:150px;font-weight:700}
 .bar{flex:1;height:13px;background:var(--bd);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;border-radius:9px;transition:width 1s cubic-bezier(.2,.8,.2,1)}
@@ -58,8 +83,8 @@ table{width:100%;border-collapse:collapse;font-size:13.5px}th,td{padding:9px 7px
 .tl{border-left:2px solid var(--bd);padding-left:22px;margin-left:8px}
 .tl-item{position:relative;padding-bottom:28px}
 .tl-item::before{content:"";position:absolute;left:-28px;top:4px;width:12px;height:12px;border-radius:50%;background:linear-gradient(90deg,var(--ac),var(--ac2));box-shadow:0 0 0 4px color-mix(in srgb,var(--ac) 20%,transparent)}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.reveal.on{opacity:1;transform:none}
-.proj{transition:transform .2s,box-shadow .2s}.proj:hover{transform:translateY(-5px)}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .55s var(--ease),transform .55s var(--ease)}.reveal.on{opacity:1;transform:none}
+.proj{transition:transform .28s var(--ease),box-shadow .28s var(--ease),border-color .22s var(--ease)}.proj:hover{transform:translateY(-4px);border-color:var(--bd-hi)}
 .n{color:var(--mut);font-size:13px}
 input[type=range]{width:100%;accent-color:var(--ac)}
 .cta{background:linear-gradient(120deg,var(--ac),var(--ac2) 60%,var(--ac3));border-radius:28px;padding:48px 30px;text-align:center;color:#fff}
@@ -86,8 +111,8 @@ input[type=range]{width:100%;accent-color:var(--ac)}
 .dqchip .dots{display:inline-flex;gap:2px}
 .dqchip .sc{font-weight:800;color:var(--ac)}
 .g4{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
-.fl-card{transition:transform .2s,box-shadow .2s}
-.fl-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.fl-card{transition:transform .26s var(--ease),box-shadow .26s var(--ease),border-color .22s var(--ease)}
+.fl-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--bd-hi)}
 .pillarcard{border-radius:18px;padding:16px;background:var(--card);border:1px solid var(--bd);position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s,border-color .2s;display:flex;flex-direction:column;justify-content:space-between;gap:14px;cursor:pointer}
 .pillarcard:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:color-mix(in srgb,var(--pc,var(--ac)) 50%,var(--bd))}
 .pillarcard .pc-top{display:flex;align-items:flex-start;gap:10px}
@@ -134,7 +159,7 @@ input[type=range]{width:100%;accent-color:var(--ac)}
 .qt button{border:0;background:transparent;color:var(--mut);padding:6px 14px;border-radius:99px;font:700 12.5px inherit;cursor:pointer}
 .qt button.on{background:linear-gradient(90deg,var(--ac),var(--ac2));color:#fff}
 .mini{background:color-mix(in srgb,var(--card) 70%,transparent);border:1px solid var(--bd);border-radius:14px;padding:12px;text-align:center}
-.mini b{display:block;font-size:20px;color:var(--ac);font-weight:800}
+.mini b{display:block;font-size:20px;color:var(--ac);font-weight:800;font-variant-numeric:tabular-nums}
 .mini span{font-size:11.5px;color:var(--mut);font-weight:600}
 .flow3{display:flex;gap:8px;align-items:stretch;flex-wrap:wrap}
 .flow3 .fb{flex:1;min-width:160px;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px}
@@ -147,9 +172,10 @@ input[type=range]{width:100%;accent-color:var(--ac)}
 .metric3 div{background:linear-gradient(135deg,color-mix(in srgb,var(--ac) 12%,transparent),transparent);border:1px solid var(--bd);border-radius:14px;padding:12px;text-align:center}
 .metric3 b{font-size:15.5px !important}
 .metric3 .n{font-size:12px;line-height:1.4}
-.suite{cursor:pointer;border:1px solid var(--bd);border-radius:16px;padding:12px 14px;background:var(--card);transition:.2s}
-.suite.on{border-color:var(--ac);box-shadow:0 0 0 2px color-mix(in srgb,var(--ac) 35%,transparent)}
-.suite b.big{display:block;font-size:15px;color:var(--ac);margin:3px 0}
+.suite{cursor:pointer;border:1px solid var(--bd);border-radius:16px;padding:12px 14px;background:var(--card);box-shadow:inset 0 1px 0 var(--spec);transition:transform .24s var(--ease),border-color .2s var(--ease),box-shadow .24s var(--ease)}
+.suite:hover{transform:translateY(-2px);border-color:var(--bd-hi)}
+.suite.on{border-color:var(--lh);box-shadow:0 0 0 2px color-mix(in srgb,var(--lh) 32%,transparent)}
+.suite b.big{display:block;font-size:15px;color:var(--lh);margin:3px 0}
 .suite .stitle{font-weight:700;font-size:14px;line-height:1.3}
 .suite .ssub{font-size:12px;color:var(--mut);display:block;margin-top:2px}
 .suite-detail{margin-top:14px;padding:16px;border-radius:16px;border:1px dashed var(--bd);background:color-mix(in srgb,var(--card) 70%,transparent)}
@@ -189,28 +215,31 @@ input[type=range]{width:100%;accent-color:var(--ac)}
 .v-meta b{color:var(--fg)}
 .v-liner{margin-top:8px;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,var(--ac) 10%,transparent);font-size:12.5px;color:var(--fg)}
 @media(max-width:640px){.v-kpis{grid-template-columns:repeat(3,1fr)}.v-bars,.v-controls{grid-template-columns:1fr}.vault-fab{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.hero-stagger,.reveal{opacity:1!important;transform:none!important}}
 </style></head><body>
 <div class="bgfx"></div><div class="grid-fx"></div><div class="cursor-glow"></div><div class="noise"></div><div class="progress" id="prog"></div>
 <nav><div class="w"><a href="#top" class="brand">OM</a><div class="lk">
 <a href="#impact">Impact</a><a href="#dashboard">Dashboard</a><a href="#pipeline">Pipeline</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
 <div style="display:flex;gap:8px;align-items:center"><button class="btn" id="open-vault-nav" style="padding:7px 12px;font-size:12.5px;border-color:var(--ac);color:var(--ac);white-space:nowrap;flex-shrink:0">🔍 Vault (548)</button><button class="btn" id="th" aria-label="Toggle theme" style="padding:8px 12px">◐</button></div></div></nav>
 <div class="w">
-<header id="top" style="padding:46px 0 10px">
-<h1>Ojas Mahalle</h1>
-<p class="sub" style="font-size:18px;color:var(--fg);font-weight:600">Engineering trust across data.</p>
-<p class="sub">8+ years across Lakehouse data quality, BI data observability, financial reporting integrity, and BFSI regulatory compliance.</p>
-<p class="sub">AI-accelerated engineering. Human-led, QA-certified, evidence-driven verification. Measurable business impact.</p>
-<div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px">
-<a class="btn p" href="https://www.linkedin.com/in/ojas-mahalle-644ba7370/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.82-2 3.74-2 4 0 4.74 2.5 4.74 5.8V21h-4v-5.7c0-1.36-.02-3.1-1.9-3.1-1.9 0-2.2 1.5-2.2 3V21H9z"/></svg>LinkedIn</a>
+<header id="top" style="padding:52px 0 14px">
+<div class="hero-stagger d1"><span class="hero-pill"><span class="hero-dot"></span>Data Quality &amp; ETL Automation Engineer</span></div>
+<h1 class="hero-stagger d2">Ojas Mahalle</h1>
+<div class="pillar-rule hero-stagger d2" aria-hidden="true"><i style="background:var(--lh)"></i><i style="background:var(--ac)"></i><i style="background:var(--gd)"></i><i style="background:var(--ac3)"></i></div>
+<p class="sub hero-stagger d3" style="font-size:19px;color:var(--fg);font-weight:650;letter-spacing:-.01em;margin-bottom:8px">Engineering trust across data.</p>
+<p class="sub hero-stagger d3" style="margin-bottom:8px">8+ years across Lakehouse data quality, BI data observability, financial reporting integrity, and BFSI regulatory compliance.</p>
+<p class="sub hero-stagger d4">AI-accelerated engineering. Human-led, QA-certified, evidence-driven verification. Measurable business impact.</p>
+<div class="hero-stagger d4" style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px">
+<a class="btn p" href="https://www.linkedin.com/in/ojas-mahalle/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.82-2 3.74-2 4 0 4.74 2.5 4.74 5.8V21h-4v-5.7c0-1.36-.02-3.1-1.9-3.1-1.9 0-2.2 1.5-2.2 3V21H9z"/></svg>LinkedIn</a>
 <a class="btn" href="https://github.com/mahalleojas-gif" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-3.16 19.5c.5.1.68-.22.68-.48v-1.7c-2.78.6-3.37-1.2-3.37-1.2-.46-1.15-1.11-1.46-1.11-1.46-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.93 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 015 0c1.9-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.83-2.34 4.68-4.57 4.92.36.31.68.92.68 1.86v2.75c0 .27.18.58.69.48A10 10 0 0012 2z"/></svg>GitHub</a>
 <a class="btn" href="mailto:mahalleojas@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/></svg>Email</a>
 </div>
-<div class="g g5" id="impact">
-<div class="card kcard reveal"><i class="glow"></i><div class="k" data-n="4.81" data-d="2" data-s="M+">0</div><div class="l">active accounts validated</div></div>
-<div class="card kcard reveal"><i class="glow"></i><div class="k" data-n="4000" data-s="+">0</div><div class="l">Lakehouse tables covered</div></div>
-<div class="card kcard reveal"><i class="glow"></i><div class="k" data-n="70" data-s="+">0</div><div class="l">daily reports reconciled</div></div>
-<div class="card kcard reveal"><i class="glow"></i><div class="k" data-n="140" data-s="+">0</div><div class="l">scheduled recon runs</div></div>
-<div class="card kcard reveal"><i class="glow"></i><div class="k" data-n="20" data-s="+">0</div><div class="l">Power BI dashboards</div></div>
+<div class="g g5 hero-stagger d5" id="impact">
+<div class="card kcard reveal" style="--kc:var(--ac3)"><i class="glow"></i><div class="k" data-n="4.81" data-d="2" data-s="M+">0</div><div class="l">active accounts validated</div></div>
+<div class="card kcard reveal" style="--kc:var(--lh)"><i class="glow"></i><div class="k" data-n="4000" data-s="+">0</div><div class="l">Lakehouse tables covered</div></div>
+<div class="card kcard reveal" style="--kc:var(--gd)"><i class="glow"></i><div class="k" data-n="70" data-s="+">0</div><div class="l">daily reports reconciled</div></div>
+<div class="card kcard reveal" style="--kc:var(--lh)"><i class="glow"></i><div class="k" data-n="140" data-s="+">0</div><div class="l">scheduled recon runs</div></div>
+<div class="card kcard reveal" style="--kc:var(--ac)"><i class="glow"></i><div class="k" data-n="20" data-s="+">0</div><div class="l">Power BI dashboards</div></div>
 </div></header>
 <section id="methodology"><span class="eyebrow">How I Work</span><h2>AI-Accelerated, Human-Verified Engineering</h2><p class="sub">Every suite in this portfolio was built this way — the capability is translating a requirement into a validation approach and owning its correctness, not hand-typed syntax.</p>
 <div class="card reveal"><div class="stepper" style="flex-wrap:wrap">
@@ -521,7 +550,7 @@ input[type=range]{width:100%;accent-color:var(--ac)}
 
 <section id="contact"><div class="cta reveal"><h2>Let's talk</h2><p>Hiring for data quality or ETL automation?</p>
 <a class="btn" style="background:#fff;color:var(--ac);border:0" href="mailto:mahalleojas@gmail.com">Email me</a>
-<a class="btn" style="background:transparent;color:#fff;border-color:#ffffff55" href="https://www.linkedin.com/in/ojas-mahalle-644ba7370/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a class="btn" style="background:transparent;color:#fff;border-color:#ffffff55" href="https://www.linkedin.com/in/ojas-mahalle/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
 <a class="btn" style="background:transparent;color:#fff;border-color:#ffffff55" href="https://github.com/mahalleojas-gif" target="_blank" rel="noopener noreferrer">GitHub</a></div>
 <p class="n" style="text-align:center;margin-top:18px">All dashboard data on this page is synthetic. No employer data is shown.</p></section>
 </div>
