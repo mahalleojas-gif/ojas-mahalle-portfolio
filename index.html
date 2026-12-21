@@ -88,13 +88,30 @@ input[type=range]{width:100%;accent-color:var(--ac)}
 .g4{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
 .fl-card{transition:transform .2s,box-shadow .2s}
 .fl-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
-.pillarcard{border-radius:18px;padding:18px;background:var(--card);border:1px solid var(--bd);position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s}
-.pillarcard .strip{position:absolute;top:0;left:0;right:0;height:4px}
-.pillarcard h4{margin:14px 0 12px;font-size:14px;font-weight:800;display:flex;align-items:center;gap:8px}
-.pillarcard .stats{display:flex;gap:14px}
-.pillarcard .stat{flex:1}
-.pillarcard .stat b{display:block;font-size:23px;font-weight:800;letter-spacing:-.01em}
-.pillarcard .stat span{font-size:11px;color:var(--mut);font-weight:600}
+.pillarcard{border-radius:18px;padding:16px;background:var(--card);border:1px solid var(--bd);position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s,border-color .2s;display:flex;flex-direction:column;justify-content:space-between;gap:14px;cursor:pointer}
+.pillarcard:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:color-mix(in srgb,var(--pc,var(--ac)) 50%,var(--bd))}
+.pillarcard .pc-top{display:flex;align-items:flex-start;gap:10px}
+.pillarcard .pc-ico{flex:0 0 36px;width:36px;height:36px;border-radius:11px;display:flex;align-items:center;justify-content:center;background:color-mix(in srgb,var(--pc,var(--ac)) 14%,transparent);color:var(--pc,var(--ac));border:1px solid color-mix(in srgb,var(--pc,var(--ac)) 28%,transparent)}
+.pillarcard .pc-ico svg{width:18px;height:18px}
+.pillarcard .pc-tag{font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--pc,var(--ac));line-height:1.2}
+.pillarcard h4{margin:2px 0 0;font-size:13.5px;font-weight:800;line-height:1.25;color:var(--fg)}
+.pillarcard .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pillarcard .stat{padding:10px;border-radius:12px;background:color-mix(in srgb,var(--pc,var(--ac)) 6%,var(--bg));border:1px solid color-mix(in srgb,var(--pc,var(--ac)) 14%,var(--bd))}
+.pillarcard .stat b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--fg);line-height:1.15}
+.pillarcard .stat span{display:block;font-size:10.5px;color:var(--mut);font-weight:600;margin-top:3px;line-height:1.25}
+.dq-panel{display:grid;grid-template-columns:minmax(260px,.85fr) 1.35fr;gap:20px;padding:18px;border-radius:16px;background:color-mix(in srgb,var(--bg) 50%,var(--card));border:1px solid var(--bd);align-items:center}
+@media(max-width:860px){.dq-panel{grid-template-columns:1fr}}
+.dq-legend{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 12px}
+.dq-leg-pill{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:99px;font-size:11px;font-weight:700;background:var(--card);border:1px solid var(--bd);color:var(--fg)}
+.dq-out{padding:10px 12px;border-radius:11px;background:color-mix(in srgb,var(--ok) 9%,var(--card));border:1px solid color-mix(in srgb,var(--ok) 28%,var(--bd));font-size:12px;line-height:1.45;color:var(--fg)}
+.dq-grid-pro{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(max-width:540px){.dq-grid-pro{grid-template-columns:1fr}}
+.dq-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px;border-radius:11px;background:var(--card);border:1px solid var(--bd);font-size:12.5px;transition:border-color .15s,transform .15s}
+.dq-row:hover{border-color:var(--ac);transform:translateY(-1px)}
+.dq-row b{font-weight:700;color:var(--fg);line-height:1.25}
+.dq-row .dots{display:inline-flex;gap:4px;flex-shrink:0}
+.dq-row .dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+.dq-row .dot.off{background:transparent;border:1.5px solid color-mix(in srgb,var(--mut) 45%,transparent)}
 .callout{border-left:4px solid var(--ac);background:color-mix(in srgb,var(--ac) 8%,transparent);padding:12px 14px;border-radius:0 12px 12px 0}
 .logstep{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px dashed var(--bd);opacity:0;transform:translateX(-8px);animation:slidein .4s forwards}
 @keyframes slidein{to{opacity:1;transform:none}}
@@ -215,18 +232,64 @@ input[type=range]{width:100%;accent-color:var(--ac)}
 <p class="eyebrow" style="margin:0 0 8px">Capability Overview</p>
 <p style="font-size:15px;color:var(--fg);font-weight:700;margin:0 0 16px">A 4,000+ table Lakehouse, tested end to end — ingestion through boardroom BI, with the regulatory depth auditors expect.</p>
 <div class="g g4" style="margin-bottom:14px">
-<div class="pillarcard"><div class="strip" style="background:var(--sv)"></div><h4>🗄️ Lakehouse Quality Engineering</h4><div class="stats"><div class="stat"><b style="color:var(--sv)">3,000+</b><span>Silver Layer Tables</span></div><div class="stat"><b style="color:var(--sv)">870+</b><span>Gold Star Schema Marts</span></div></div></div>
-<div class="pillarcard"><div class="strip" style="background:var(--ac)"></div><h4>📊 BI Data Observability</h4><div class="stats"><div class="stat"><b style="color:var(--ac)">20+</b><span>Power BI Dashboards</span></div><div class="stat"><b style="color:var(--ac)">90+</b><span>Intraday Power BI Runs</span></div></div></div>
-<div class="pillarcard"><div class="strip" style="background:var(--gd)"></div><h4>🧾 Financial Reporting Validation</h4><div class="stats"><div class="stat"><b style="color:var(--gd)">70+</b><span>Daily Financial Reports</span></div><div class="stat"><b style="color:var(--gd)">960K+</b><span>Discrepancies Triaged</span></div></div></div>
-<div class="pillarcard"><div class="strip" style="background:var(--ac3)"></div><h4>🏦 BFSI Domain &amp; Regulatory Assurance</h4><div class="stats"><div class="stat"><b style="color:var(--ac3)">4.6M+</b><span>AML Customer Keys</span></div><div class="stat"><b style="color:var(--ac3)">16</b><span>Loan Origination Channels</span></div></div></div>
+<div class="pillarcard" data-go="0" style="--pc:#5b8cff">
+  <div class="pc-top">
+    <div class="pc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg></div>
+    <div><span class="pc-tag">Pillar 01</span><h4>Lakehouse Quality Engineering</h4></div>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>3,000+</b><span>Silver Layer Tables</span></div>
+    <div class="stat"><b>870+</b><span>Gold Star Schema Marts</span></div>
+  </div>
 </div>
-<div style="margin-bottom:18px"><span class="chip" style="border-color:var(--sv);color:var(--sv)">4 Lending Platforms: FinnOne, OmniFin, Vector, Factorin</span><span class="chip" style="border-color:var(--ac3);color:var(--ac3)">16 Loan Origination Channels</span><span class="chip" style="border-color:var(--gd);color:var(--gd)">6 Scheduled Databricks Workflow Jobs</span></div>
-<hr style="border:none;border-top:1px solid var(--bd);margin:4px 0 18px">
-<p style="margin:0 0 6px;font-weight:700;font-size:15px">11 Data Quality Dimensions Covered</p>
-<p class="n" style="margin:0 0 10px">The same core checks run end to end — Bronze JSON, Source-to-Silver, Gold Marts, Power BI dashboards, 70+ daily financial reports, and the AML/CDD compliance mart — across 7 task-specific Databricks validation suites.</p>
-<p class="n" style="margin:0 0 10px">Pillars: <span style="color:var(--sv)">●</span> Lakehouse &nbsp;<span style="color:var(--ac)">●</span> BI &nbsp;<span style="color:var(--gd)">●</span> Financial &nbsp;<span style="color:var(--ac3)">●</span> BFSI &nbsp;·&nbsp; hollow = not applicable. Hover a check for its full pillar list.</p>
-<div id="dqchips" style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:14px 0 14px"></div>
-<p class="n" style="margin-top:10px">Outputs: Multi-sheet Excel discrepancy workbooks &amp; PASS / FAIL / WARNING scorecards gating Gold Mart and BI promotion.</p>
+<div class="pillarcard" data-go="1" style="--pc:var(--ac)">
+  <div class="pc-top">
+    <div class="pc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 16v-5M12 16V8M17 16v-3"/></svg></div>
+    <div><span class="pc-tag">Pillar 02</span><h4>BI Data Observability</h4></div>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>20+</b><span>Power BI Dashboards</span></div>
+    <div class="stat"><b>90+</b><span>Intraday Power BI Runs</span></div>
+  </div>
+</div>
+<div class="pillarcard" data-go="2" style="--pc:var(--gd)">
+  <div class="pc-top">
+    <div class="pc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div>
+    <div><span class="pc-tag">Pillar 03</span><h4>Financial Reporting Validation</h4></div>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>70+</b><span>Daily Financial Reports</span></div>
+    <div class="stat"><b>960K+</b><span>Discrepancies Triaged</span></div>
+  </div>
+</div>
+<div class="pillarcard" data-go="3" style="--pc:var(--ac3)">
+  <div class="pc-top">
+    <div class="pc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+    <div><span class="pc-tag">Pillar 04</span><h4>BFSI Domain &amp; Regulatory Assurance</h4></div>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>4.6M+</b><span>AML Customer Keys</span></div>
+    <div class="stat"><b>16</b><span>Loan Origination Channels</span></div>
+  </div>
+</div>
+</div>
+<div style="margin-bottom:18px"><span class="chip" style="border-color:#5b8cff;color:#5b8cff">4 Lending Platforms: FinnOne, OmniFin, Vector, Factorin</span><span class="chip" style="border-color:var(--ac3);color:var(--ac3)">16 Loan Origination Channels</span><span class="chip" style="border-color:var(--gd);color:var(--gd)">6 Scheduled Databricks Workflow Jobs</span></div>
+<div class="dq-panel" style="margin-bottom:18px">
+  <div>
+    <p class="eyebrow" style="margin:0 0 4px">End-to-End Coverage Matrix</p>
+    <p style="margin:0 0 8px;font-weight:800;font-size:17px;line-height:1.25">11 Data Quality Dimensions Covered</p>
+    <p class="n" style="margin:0;line-height:1.5">The same core checks run end to end — Bronze JSON, Source-to-Silver, Gold Marts, Power BI dashboards, 70+ daily financial reports, and the AML/CDD compliance mart — across 7 task-specific Databricks validation suites.</p>
+    <div class="dq-legend">
+      <span class="dq-leg-pill"><i style="width:7px;height:7px;border-radius:50%;background:var(--sv);display:inline-block"></i>Lakehouse</span>
+      <span class="dq-leg-pill"><i style="width:7px;height:7px;border-radius:50%;background:var(--ac);display:inline-block"></i>BI</span>
+      <span class="dq-leg-pill"><i style="width:7px;height:7px;border-radius:50%;background:var(--gd);display:inline-block"></i>Financial</span>
+      <span class="dq-leg-pill"><i style="width:7px;height:7px;border-radius:50%;background:var(--ac3);display:inline-block"></i>BFSI</span>
+      <span class="n" style="font-size:11px;align-self:center">· hollow = not applicable · hover for pillars</span>
+    </div>
+    <div class="dq-out"><b>Outputs:</b> Multi-sheet Excel discrepancy workbooks &amp; PASS / FAIL / WARNING scorecards gating Gold Mart and BI promotion.</div>
+  </div>
+  <div id="dqchips" class="dq-grid-pro"></div>
+</div>
 <hr style="border:none;border-top:1px solid var(--bd);margin:18px 0">
 <p style="margin:0 0 4px;font-weight:700;font-size:15px">Four Ways This Shows Up Below</p>
 <p class="n" style="margin:0 0 12px">Click any pillar card below to jump straight to its live architecture flow, checks &amp; simulator ↓</p>
@@ -616,9 +679,9 @@ showSuite(0);
 const DIM_PILLARS={'Completeness':['sv','ac','gd','ac3'],'Uniqueness':['sv','ac3'],'Referential Integrity':['sv','ac3'],'Schema Drift':['sv','ac3'],'Idempotency':['sv','gd'],'SCD Type 2':['sv','ac3'],'MD5 Row Hashing':['sv','gd'],'Exact Decimal':['sv','gd','ac3'],'CDC Parity':['sv','gd','ac3'],'JSON Schema Validation':['sv'],'Full &amp; Incremental Load Testing':['sv','gd','ac3']};
 const PILLAR_COLS=['sv','ac','gd','ac3'],PILLAR_LBL=['Lakehouse','BI','Financial','BFSI'];
 const DQ_KEYS=Object.keys(DIM_PILLARS);
-function dqChip(k){const pl=DIM_PILLARS[k].map(p=>PILLAR_LBL[PILLAR_COLS.indexOf(p)]);const dots=PILLAR_COLS.map(p=>DIM_PILLARS[k].includes(p)?`<span style="width:7px;height:7px;border-radius:50%;background:var(--${p});display:inline-block"></span>`:`<span style="width:7px;height:7px;border-radius:50%;background:var(--bd);display:inline-block"></span>`).join('');return `<span class="dqchip" title="Pillars: ${pl.join(', ')}"><b>${k}</b><span class="dots">${dots}</span></span>`}
+function dqChip(k){const pl=DIM_PILLARS[k].map(p=>PILLAR_LBL[PILLAR_COLS.indexOf(p)]);const dots=PILLAR_COLS.map(p=>DIM_PILLARS[k].includes(p)?`<span class="dot" style="background:var(--${p})"></span>`:`<span class="dot off"></span>`).join('');return `<div class="dq-row" title="Pillars: ${pl.join(', ')}"><b>${k}</b><span class="dots">${dots}</span></div>`}
 H($('#dqchips'),DQ_KEYS.map(dqChip).join(''));
-$('#pillars').onclick=e=>{const c=e.target.closest('[data-go]');if(!c)return;const i=+c.dataset.go;document.querySelectorAll('#tabs button')[i]?.click();$('#wb').scrollIntoView({behavior:'smooth',block:'start'})};
+document.querySelectorAll('.pillarcard[data-go], #pillars [data-go]').forEach(el=>el.addEventListener('click',()=>{const i=+el.dataset.go;document.querySelectorAll('#tabs button')[i]?.click();$('#wb').scrollIntoView({behavior:'smooth',block:'start'})}));
 const W3=[.22,.17,.13,.1,.08,.06,.05,.04,.03,.03,.02,.02,.015,.01,.01,.005];
 let celebrated3=false;
 function confetti3(x,y){const cols=['var(--ac)','var(--ac2)','var(--ac3)','var(--ok)','var(--gd)'];for(let i=0;i<18;i++){const d=document.createElement('div');d.className='confetti';d.style.left=x+'px';d.style.top=y+'px';d.style.background=cols[i%cols.length];d.style.setProperty('--dx',(Math.random()*180-90)+'px');document.body.appendChild(d);setTimeout(()=>d.remove(),1200)}}
