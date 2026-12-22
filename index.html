@@ -15,32 +15,37 @@
 <meta name="claude:search" content="Richly designed interactive portfolio for a senior data quality and ETL automation engineer. Features a bento stat grid, animated before/after impact panel, an interactive Lakehouse QA & Reconciliation Workbench with lakehouse scale metrics, an 11-dimension quality coverage matrix, a validation-suite explorer, intraday Power BI 3-way reconciliation and a 16-rule suppression engine breakdown, a bronze/silver/gold medallion pipeline visual, project case-study cards, a skills matrix, education and an experience timeline. Resembles a premium SaaS analytics product page or a data-engineering case-study site.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
-:root{--bg:#f8fafc;--fg:#0b1220;--mut:#526079;--card:rgba(255,255,255,.92);--bd:rgba(15,23,42,.09);--bd-hi:rgba(13,148,136,.35);--ac:#2563eb;--ac2:#0d9488;--ac3:#db2777;--ok:#059669;--wr:#d97706;--er:#dc2626;--br:#b4793f;--sv:#94a3b8;--lh:#0d9488;--gd:#c8921e;--spec:rgba(255,255,255,.95);--shadow:0 16px 38px -22px rgba(15,23,42,.15);--ease:cubic-bezier(.16,1,.3,1);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0e14;--fg:#f1f5f9;--mut:#94a3b8;--card:#131822;--bd:#232c3d;--bd-hi:rgba(45,212,191,.36);--ac:#60a5fa;--ac2:#2dd4bf;--ac3:#f472b6;--ok:#34d399;--wr:#fbbf24;--er:#fb7185;--br:#c99662;--sv:#b6c0d6;--lh:#2dd4bf;--gd:#e8c25f;--spec:rgba(255,255,255,.05);--shadow:0 22px 54px -26px rgba(0,0,0,.78);color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0b0e14;--fg:#f1f5f9;--mut:#94a3b8;--card:#131822;--bd:#232c3d;--bd-hi:rgba(45,212,191,.36);--ac:#60a5fa;--ac2:#2dd4bf;--ac3:#f472b6;--ok:#34d399;--wr:#fbbf24;--er:#fb7185;--br:#c99662;--sv:#b6c0d6;--lh:#2dd4bf;--gd:#e8c25f;--spec:rgba(255,255,255,.05);--shadow:0 22px 54px -26px rgba(0,0,0,.78);color-scheme:dark}
+:root{--bg:#f3f5fb;--fg:#0e1526;--mut:#5a6584;--card:#ffffffe6;--bd:#e2e6f2;--bd-hi:rgba(59,108,240,.35);--ac:#3b6cf0;--ac2:#8a4dff;--ac3:#ff5fa8;--ok:#10a569;--wr:#e2922a;--er:#e0433a;--br:#b4793f;--sv:#9aa6bd;--lh:#0d9488;--gd:#d8a73b;--spec:rgba(255,255,255,.95);--shadow:0 20px 50px -24px rgba(30,45,90,.22);--ease:cubic-bezier(.16,1,.3,1);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#070b16;--fg:#eaeefb;--mut:#9aa6c8;--card:#121a30e0;--bd:#232e4d;--bd-hi:rgba(111,147,255,.42);--ac:#6f93ff;--ac2:#a981ff;--ac3:#ff7db8;--ok:#34d399;--wr:#f5b53f;--er:#ff6b62;--br:#c99662;--sv:#b6c0d6;--lh:#2dd4bf;--gd:#e8c25f;--spec:rgba(255,255,255,.05);--shadow:0 22px 58px -22px rgba(0,0,0,.68);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#070b16;--fg:#eaeefb;--mut:#9aa6c8;--card:#121a30e0;--bd:#232e4d;--bd-hi:rgba(111,147,255,.42);--ac:#6f93ff;--ac2:#a981ff;--ac3:#ff7db8;--ok:#34d399;--wr:#f5b53f;--er:#ff6b62;--br:#c99662;--sv:#b6c0d6;--lh:#2dd4bf;--gd:#e8c25f;--spec:rgba(255,255,255,.05);--shadow:0 22px 58px -22px rgba(0,0,0,.68);color-scheme:dark}
 html{scroll-padding-top:70px;scroll-behavior:smooth}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:15.5px/1.62 "Inter","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden;position:relative}
-.bgfx{content:"";position:fixed;inset:-14% -10% auto -10%;height:78vh;z-index:-1;background:radial-gradient(30% 42% at 62% 8%,color-mix(in srgb,var(--lh) 16%,transparent),transparent 72%),radial-gradient(28% 40% at 76% 18%,color-mix(in srgb,var(--ac) 16%,transparent),transparent 72%),radial-gradient(24% 36% at 88% 12%,color-mix(in srgb,var(--gd) 11%,transparent),transparent 72%),radial-gradient(26% 38% at 96% 24%,color-mix(in srgb,var(--ac3) 12%,transparent),transparent 72%);filter:blur(52px);transform:translate3d(0,0,0);will-change:transform;pointer-events:none;animation:auroraDrift 20s ease-in-out infinite alternate}
-@keyframes auroraDrift{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-2.5%,1.5%,0) scale(1.04)}}
-.grid-fx{position:fixed;inset:0;z-index:-2;background-image:radial-gradient(color-mix(in srgb,var(--fg) 13%,transparent) 1px,transparent 1px);background-size:28px 28px;mask-image:radial-gradient(80% 62% at 50% 0%,#000 10%,transparent 85%);opacity:.34;pointer-events:none}
+.bgfx{content:"";position:fixed;inset:-10% -10% auto -10%;height:72vh;z-index:-1;background:radial-gradient(40% 50% at 15% 10%,color-mix(in srgb,var(--ac) 24%,transparent),transparent),radial-gradient(35% 45% at 85% 22%,color-mix(in srgb,var(--ac2) 20%,transparent),transparent),radial-gradient(30% 40% at 55% 0%,color-mix(in srgb,var(--ac3) 12%,transparent),transparent);filter:blur(44px);transform:translate3d(0,0,0);will-change:transform;pointer-events:none;animation:auroraDrift 22s ease-in-out infinite alternate}
+@keyframes auroraDrift{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-2%,1.2%,0) scale(1.03)}}
+.grid-fx{position:fixed;inset:0;z-index:-2;background-image:radial-gradient(color-mix(in srgb,var(--fg) 13%,transparent) 1px,transparent 1px);background-size:26px 26px;mask-image:radial-gradient(74% 58% at 50% 0%,#000,transparent);opacity:.42;pointer-events:none}
+.vec-fx{position:fixed;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none;opacity:.32;mask-image:radial-gradient(ellipse 85% 65% at 72% 18%,#000 0%,rgba(0,0,0,.45) 45%,transparent 82%);-webkit-mask-image:radial-gradient(ellipse 85% 65% at 72% 18%,#000 0%,rgba(0,0,0,.45) 45%,transparent 82%)}
+.vec-fx path,.vec-fx line{stroke:var(--ac);stroke-opacity:.42;fill:none;stroke-width:1}
+.vec-fx .vd{stroke-dasharray:4 6;stroke:var(--ac2);stroke-opacity:.38}
+.vec-fx circle{fill:var(--bg);stroke:var(--ac);stroke-opacity:.55;stroke-width:1.2}
+.vec-fx .vn{fill:var(--ac);fill-opacity:.45;stroke:none}
 .w{max-width:1100px;margin:auto;padding:0 22px}
 nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);background:color-mix(in srgb,var(--bg) 76%,transparent);border-bottom:1px solid var(--bd)}
 nav .w{display:flex;align-items:center;justify-content:space-between;padding:12px 22px;gap:10px}
 nav a{color:var(--mut);text-decoration:none;font-weight:600;font-size:13.5px;letter-spacing:-.005em;transition:color .2s var(--ease)}
 nav .lk{display:flex;gap:18px;flex-wrap:wrap}
 nav .lk a{position:relative;padding:4px 0}
-nav .lk a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;border-radius:99px;background:linear-gradient(90deg,var(--lh),var(--ac));transform:scaleX(0);transform-origin:left;transition:transform .28s var(--ease)}
+nav .lk a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;border-radius:99px;background:linear-gradient(90deg,var(--ac),var(--ac2));transform:scaleX(0);transform-origin:left;transition:transform .28s var(--ease)}
 nav .lk a:hover{color:var(--fg)}
 nav .lk a:hover::after{transform:scaleX(1)}
-.brand{font-weight:800;font-size:15px;letter-spacing:-.02em;background:linear-gradient(90deg,var(--lh),var(--ac));-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand{font-weight:800;font-size:15px;letter-spacing:-.02em;background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent}
 section{padding:48px 0;position:relative}
-h1{font-size:clamp(34px,5vw,50px);line-height:1.06;margin:12px 0 8px;letter-spacing:-.032em;font-weight:800;background:linear-gradient(115deg,var(--fg) 46%,var(--ac) 84%,var(--lh) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{font-size:clamp(34px,5vw,50px);line-height:1.06;margin:12px 0 8px;letter-spacing:-.032em;font-weight:800;background:linear-gradient(100deg,var(--fg) 12%,var(--ac) 58%,var(--ac2) 92%);-webkit-background-clip:text;background-clip:text;color:transparent}
 h2{font-size:clamp(24px,3.5vw,32px);margin:0 0 8px;letter-spacing:-.022em;font-weight:800}
 .eyebrow{color:var(--ac);font-weight:750;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase}
-.hero-pill{display:inline-flex;align-items:center;gap:8px;padding:5px 13px;border-radius:99px;border:1px solid color-mix(in srgb,var(--lh) 35%,var(--bd));background:color-mix(in srgb,var(--lh) 9%,var(--card));color:var(--lh);font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;box-shadow:inset 0 1px 0 var(--spec)}
-.hero-dot{width:7px;height:7px;border-radius:50%;background:var(--lh);box-shadow:0 0 0 0 color-mix(in srgb,var(--lh) 60%,transparent);animation:pulseDot 2.2s ease-out infinite}
-@keyframes pulseDot{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--lh) 55%,transparent)}70%{box-shadow:0 0 0 7px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.hero-pill{display:inline-flex;align-items:center;gap:8px;padding:5px 13px;border-radius:99px;border:1px solid color-mix(in srgb,var(--ac) 34%,var(--bd));background:color-mix(in srgb,var(--ac) 9%,var(--card));color:var(--ac);font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;box-shadow:inset 0 1px 0 var(--spec)}
+.hero-dot{width:7px;height:7px;border-radius:50%;background:var(--ac);box-shadow:0 0 0 0 color-mix(in srgb,var(--ac) 60%,transparent);animation:pulseDot 2.2s ease-out infinite}
+@keyframes pulseDot{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--ac) 55%,transparent)}70%{box-shadow:0 0 0 7px transparent}100%{box-shadow:0 0 0 0 transparent}}
 .hero-stagger{opacity:0;transform:translateY(14px);animation:riseIn .7s var(--ease) forwards}
 .hero-stagger.d1{animation-delay:.04s}.hero-stagger.d2{animation-delay:.1s}.hero-stagger.d3{animation-delay:.16s}.hero-stagger.d4{animation-delay:.22s}.hero-stagger.d5{animation-delay:.28s}
 @keyframes riseIn{to{opacity:1;transform:none}}
@@ -219,7 +224,29 @@ input[type=range]{width:100%;accent-color:var(--ac)}
 @media(max-width:640px){.v-kpis{grid-template-columns:repeat(3,1fr)}.v-bars,.v-controls{grid-template-columns:1fr}.vault-fab{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.hero-stagger,.reveal{opacity:1!important;transform:none!important}}
 </style></head><body>
-<div class="bgfx"></div><div class="grid-fx"></div><div class="cursor-glow"></div><div class="noise"></div><div class="progress" id="prog"></div>
+<div class="bgfx"></div><div class="grid-fx"></div>
+<svg class="vec-fx" viewBox="0 0 1440 900" preserveAspectRatio="xMaxYMin slice" aria-hidden="true">
+  <g>
+    <path d="M520,120 H820 L880,180 H1160 L1220,120 H1440"/>
+    <path d="M640,260 H920 L980,200 H1260 L1320,260 H1440" class="vd"/>
+    <path d="M460,380 H760 L820,440 H1080 L1140,380 H1440"/>
+    <path d="M720,520 H1000 L1060,460 H1300 L1360,520 H1440" class="vd"/>
+    <line x1="880" y1="180" x2="880" y2="380"/>
+    <line x1="1160" y1="180" x2="1160" y2="460" class="vd"/>
+    <line x1="1080" y1="440" x2="1080" y2="620"/>
+    <line x1="1260" y1="200" x2="1260" y2="460"/>
+    <circle cx="820" cy="120" r="4"/><circle cx="880" cy="180" r="5"/><circle cx="1160" cy="180" r="5"/>
+    <circle cx="1220" cy="120" r="4"/><circle cx="920" cy="260" r="4"/><circle cx="980" cy="200" r="5"/>
+    <circle cx="1260" cy="200" r="5"/><circle cx="760" cy="380" r="4"/><circle cx="820" cy="440" r="5"/>
+    <circle cx="1080" cy="440" r="5"/><circle cx="1140" cy="380" r="4"/><circle cx="1060" cy="460" r="5"/>
+    <circle cx="880" cy="180" r="1.8" class="vn"/><circle cx="1160" cy="180" r="1.8" class="vn"/>
+    <circle cx="980" cy="200" r="1.8" class="vn"/><circle cx="1080" cy="440" r="1.8" class="vn"/>
+    <rect x="945" y="106" width="54" height="28" rx="6" fill="none" stroke="var(--ac)" stroke-opacity=".3"/>
+    <rect x="1225" y="246" width="58" height="28" rx="6" fill="none" stroke="var(--ac2)" stroke-opacity=".28"/>
+    <rect x="1105" y="366" width="52" height="28" rx="6" fill="none" stroke="var(--ac)" stroke-opacity=".26"/>
+  </g>
+</svg>
+<div class="cursor-glow"></div><div class="noise"></div><div class="progress" id="prog"></div>
 <nav><div class="w"><a href="#top" class="brand">OM</a><div class="lk">
 <a href="#impact">Impact</a><a href="#dashboard">Dashboard</a><a href="#pipeline">Pipeline</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
 <div style="display:flex;gap:8px;align-items:center"><button class="btn" id="open-vault-nav" style="padding:7px 12px;font-size:12.5px;border-color:var(--ac);color:var(--ac);white-space:nowrap;flex-shrink:0">🔍 Vault (548)</button><button class="btn" id="th" aria-label="Toggle theme" style="padding:8px 12px">◐</button></div></div></nav>
@@ -237,11 +264,11 @@ input[type=range]{width:100%;accent-color:var(--ac)}
 <a class="btn" href="mailto:mahalleojas@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/></svg>Email</a>
 </div>
 <div class="g g5 hero-stagger d5" id="impact">
-<div class="card kcard reveal" style="--kc:var(--ac3)"><i class="glow"></i><div class="k" data-n="4.81" data-d="2" data-s="M+">0</div><div class="l">active accounts validated</div></div>
-<div class="card kcard reveal" style="--kc:var(--lh)"><i class="glow"></i><div class="k" data-n="4000" data-s="+">0</div><div class="l">Lakehouse tables covered</div></div>
-<div class="card kcard reveal" style="--kc:var(--gd)"><i class="glow"></i><div class="k" data-n="70" data-s="+">0</div><div class="l">daily reports reconciled</div></div>
-<div class="card kcard reveal" style="--kc:var(--lh)"><i class="glow"></i><div class="k" data-n="140" data-s="+">0</div><div class="l">scheduled recon runs</div></div>
-<div class="card kcard reveal" style="--kc:var(--ac)"><i class="glow"></i><div class="k" data-n="20" data-s="+">0</div><div class="l">Power BI dashboards</div></div>
+<div class="card kcard reveal" style="--kc:var(--ac3)"><i class="glow"></i><div class="k" data-n="4.81" data-d="2" data-s="M+">4.81M+</div><div class="l">active accounts validated</div></div>
+<div class="card kcard reveal" style="--kc:var(--lh)"><i class="glow"></i><div class="k" data-n="4000" data-s="+">4,000+</div><div class="l">Lakehouse tables covered</div></div>
+<div class="card kcard reveal" style="--kc:var(--gd)"><i class="glow"></i><div class="k" data-n="70" data-s="+">70+</div><div class="l">daily reports reconciled</div></div>
+<div class="card kcard reveal" style="--kc:var(--ac2)"><i class="glow"></i><div class="k" data-n="140" data-s="+">140+</div><div class="l">scheduled recon runs</div></div>
+<div class="card kcard reveal" style="--kc:var(--ac)"><i class="glow"></i><div class="k" data-n="20" data-s="+">20+</div><div class="l">Power BI dashboards</div></div>
 </div></header>
 <section id="methodology"><span class="eyebrow">How I Work</span><h2>AI-Accelerated, Human-Verified Engineering</h2><p class="sub">Every suite in this portfolio was built this way — the capability is translating a requirement into a validation approach and owning its correctness, not hand-typed syntax.</p>
 <div class="card reveal"><div class="stepper" style="flex-wrap:wrap">
@@ -616,8 +643,9 @@ input[type=range]{width:100%;accent-color:var(--ac)}
 <script>
 const $=s=>document.querySelector(s),H=(e,h)=>e.innerHTML=h;
 $('#th').onclick=()=>{const r=document.documentElement,d=getComputedStyle(r).colorScheme==='dark';r.dataset.theme=d?'light':'dark'};
-function animK(e){const n=+e.dataset.n,d=+e.dataset.d||0,t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1200);e.textContent=(n*p).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})+(p==1?e.dataset.s:'');p<1&&requestAnimationFrame(f)})(t0)}
-document.querySelectorAll('.k').forEach(e=>{const io=new IntersectionObserver((es,o)=>{es.forEach(x=>{if(x.isIntersecting){animK(x.target);o.disconnect()}})},{threshold:.4});io.observe(e)});
+function fmtK(e,v){const d=+e.dataset.d||0;return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})+(e.dataset.s||'')}
+function animK(e){const n=+e.dataset.n;if(window.matchMedia('(prefers-reduced-motion:reduce)').matches){e.textContent=fmtK(e,n);return}const t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/950);const ease=1-Math.pow(1-p,3);e.textContent=fmtK(e,p<1?n*ease:n);if(p<1)requestAnimationFrame(f)})(t0);setTimeout(()=>{e.textContent=fmtK(e,n)},1150)}
+document.querySelectorAll('.k').forEach(e=>{e.textContent=fmtK(e,+e.dataset.n);if('IntersectionObserver' in window){const io=new IntersectionObserver((es,o)=>{es.forEach(x=>{if(x.isIntersecting){animK(x.target);o.disconnect()}})},{threshold:.1});io.observe(e)}});
 const T=['Lakehouse Quality Engineering','BI Data Observability','Financial Reporting Validation','BFSI Domain & Regulatory Assurance'];
 H($('#tabs'),T.map((t,i)=>`<button class="${i?'':'on'}" data-i="${i}">${t}</button>`).join(''));
 $('#tabs').onclick=e=>{const i=e.target.dataset.i;if(i==null)return;document.querySelectorAll('#tabs button').forEach((b,j)=>b.classList.toggle('on',j==i));document.querySelectorAll('.pn').forEach((p,j)=>p.classList.toggle('on',j==i))};
