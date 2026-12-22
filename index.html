@@ -65,15 +65,15 @@ h2{font-size:clamp(24px,3.5vw,32px);margin:0 0 8px;letter-spacing:-.022em;font-w
 .chip{display:inline-flex;align-items:center;padding:4px 11px;border-radius:99px;font-size:11.5px;font-weight:600;border:1px solid var(--bd);color:var(--mut);margin:2px 4px 2px 0;background:color-mix(in srgb,var(--card) 72%,transparent);box-shadow:inset 0 1px 0 var(--spec);transition:border-color .2s var(--ease),color .2s var(--ease)}
 .chip:hover{border-color:var(--bd-hi);color:var(--fg)}
 .kcard{position:relative;overflow:hidden}
-.kcard:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--kc,var(--ac)) 45%,var(--bd))}
-.kcard i.glow{position:absolute;inset:auto auto -36px -36px;width:96px;height:96px;border-radius:50%;background:var(--kc,var(--ac));opacity:.16;filter:blur(22px);pointer-events:none}
-.k{font-size:31px;font-weight:800;color:var(--fg);letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1.15}
+.kcard:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--ac) 48%,var(--bd))}
+.kcard i.glow{position:absolute;inset:auto auto -30px -30px;width:92px;height:92px;border-radius:50%;background:linear-gradient(135deg,var(--ac),var(--ac2));opacity:.22;filter:blur(20px);pointer-events:none}
+.k{font-size:31px;font-weight:800;color:var(--ac);letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1.15}
 .kcard .l{margin-top:4px}
 .l{font-size:12.5px;color:var(--mut);font-weight:600}
-.tabs{display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px;padding:4px;border-radius:99px;border:1px solid var(--bd);background:color-mix(in srgb,var(--bg) 55%,var(--card))}
-.tabs button{padding:8px 15px;border-radius:99px;border:1px solid transparent;background:transparent;color:var(--mut);cursor:pointer;font:650 12.5px inherit;transition:all .22s var(--ease)}
-.tabs button:hover{color:var(--fg)}
-.tabs button.on{background:linear-gradient(120deg,var(--ac),var(--ac2));color:#fff;box-shadow:0 6px 18px -6px color-mix(in srgb,var(--ac) 65%,transparent)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px;padding:0;border:0;background:transparent}
+.tabs button{padding:9px 16px;border-radius:99px;border:1px solid var(--bd);background:color-mix(in srgb,var(--card) 82%,transparent);color:var(--fg);cursor:pointer;font:700 13px inherit;box-shadow:inset 0 1px 0 var(--spec);transition:all .22s var(--ease)}
+.tabs button:hover{border-color:var(--bd-hi);transform:translateY(-1px)}
+.tabs button.on{background:linear-gradient(120deg,var(--ac),var(--ac2));color:#fff;border-color:transparent;box-shadow:0 8px 20px -6px color-mix(in srgb,var(--ac) 65%,transparent)}
 .pn{display:none;animation:fade .38s var(--ease)}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .pn.on{display:block}
 .row{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:14px}.row b{min-width:150px;font-weight:700}
@@ -254,7 +254,6 @@ input[type=range]{width:100%;accent-color:var(--ac)}
 <header id="top" style="padding:52px 0 14px">
 <div class="hero-stagger d1"><span class="hero-pill"><span class="hero-dot"></span>Data Quality &amp; ETL Automation Engineer</span></div>
 <h1 class="hero-stagger d2">Ojas Mahalle</h1>
-<div class="pillar-rule hero-stagger d2" aria-hidden="true"><i style="background:var(--lh)"></i><i style="background:var(--ac)"></i><i style="background:var(--gd)"></i><i style="background:var(--ac3)"></i></div>
 <p class="sub hero-stagger d3" style="font-size:19px;color:var(--fg);font-weight:650;letter-spacing:-.01em;margin-bottom:8px">Engineering trust across data.</p>
 <p class="sub hero-stagger d3" style="margin-bottom:8px">8+ years across Lakehouse data quality, BI data observability, financial reporting integrity, and BFSI regulatory compliance.</p>
 <p class="sub hero-stagger d4">AI-accelerated engineering. Human-led, QA-certified, evidence-driven verification. Measurable business impact.</p>
@@ -264,11 +263,11 @@ input[type=range]{width:100%;accent-color:var(--ac)}
 <a class="btn" href="mailto:mahalleojas@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/></svg>Email</a>
 </div>
 <div class="g g5 hero-stagger d5" id="impact">
-<div class="card kcard reveal" style="--kc:var(--ac3)"><i class="glow"></i><div class="k" data-n="4.81" data-d="2" data-s="M+">4.81M+</div><div class="l">active accounts validated</div></div>
-<div class="card kcard reveal" style="--kc:var(--lh)"><i class="glow"></i><div class="k" data-n="4000" data-s="+">4,000+</div><div class="l">Lakehouse tables covered</div></div>
-<div class="card kcard reveal" style="--kc:var(--gd)"><i class="glow"></i><div class="k" data-n="70" data-s="+">70+</div><div class="l">daily reports reconciled</div></div>
-<div class="card kcard reveal" style="--kc:var(--ac2)"><i class="glow"></i><div class="k" data-n="140" data-s="+">140+</div><div class="l">scheduled recon runs</div></div>
-<div class="card kcard reveal" style="--kc:var(--ac)"><i class="glow"></i><div class="k" data-n="20" data-s="+">20+</div><div class="l">Power BI dashboards</div></div>
+<div class="card kcard reveal"><i class="glow"></i><div class="k" data-n="4.81" data-d="2" data-s="M+">4.81M+</div><div class="l">active accounts validated</div></div>
+<div class="card kcard reveal"><i class="glow"></i><div class="k" data-n="4000" data-s="+">4,000+</div><div class="l">Lakehouse tables covered</div></div>
+<div class="card kcard reveal"><i class="glow"></i><div class="k" data-n="70" data-s="+">70+</div><div class="l">daily reports reconciled</div></div>
+<div class="card kcard reveal"><i class="glow"></i><div class="k" data-n="140" data-s="+">140+</div><div class="l">scheduled recon runs</div></div>
+<div class="card kcard reveal"><i class="glow"></i><div class="k" data-n="20" data-s="+">20+</div><div class="l">Power BI dashboards</div></div>
 </div></header>
 <section id="methodology"><span class="eyebrow">How I Work</span><h2>AI-Accelerated, Human-Verified Engineering</h2><p class="sub">Every suite in this portfolio was built this way — the capability is translating a requirement into a validation approach and owning its correctness, not hand-typed syntax.</p>
 <div class="card reveal"><div class="stepper" style="flex-wrap:wrap">
