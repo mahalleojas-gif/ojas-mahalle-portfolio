@@ -104,9 +104,9 @@ input[type=range]{width:100%;accent-color:var(--ac)}
 .cursor-fx{position:fixed;top:0;left:0;width:16px;height:16px;border-radius:50%;background:var(--ac);opacity:.4;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:width .2s,height .2s;mix-blend-mode:difference}
 .cursor-fx.big{width:36px;height:36px}
 @media(pointer:coarse){.cursor-fx{display:none}}
-.featured{position:relative;z-index:0;overflow:hidden}
-.featured::before{content:"";position:absolute;inset:-50%;background:conic-gradient(from 0deg,var(--ac),var(--ac2),var(--ac3),var(--ac));z-index:-2;animation:spin 5s linear infinite}
-.featured::after{content:"";position:absolute;inset:2px;border-radius:18px;background:var(--card);z-index:-1}
+.featured{position:relative;z-index:0;overflow:hidden;border-color:transparent;box-shadow:0 16px 40px -18px color-mix(in srgb,var(--ac2) 42%,transparent),var(--shadow)}
+.featured::before{content:"";position:absolute;inset:-60%;background:conic-gradient(from 0deg,var(--ac),var(--ac2),var(--ac3),var(--lh),var(--ac));z-index:-2;animation:spin 4.5s linear infinite}
+.featured::after{content:"";position:absolute;inset:2.5px;border-radius:16px;background:var(--card);z-index:-1}
 @keyframes spin{to{transform:rotate(1turn)}}
 .skel{background:linear-gradient(90deg,var(--bd) 25%,color-mix(in srgb,var(--bd) 55%,var(--card)) 50%,var(--bd) 75%);background-size:200% 100%;animation:shimmer 1.2s infinite;border-radius:8px;height:13px;margin:7px 0}
 @keyframes shimmer{to{background-position:-200% 0}}
@@ -182,8 +182,8 @@ input[type=range]{width:100%;accent-color:var(--ac)}
 .suite{cursor:pointer;border:1px solid var(--bd);border-radius:16px;padding:12px 14px;background:var(--card);box-shadow:inset 0 1px 0 var(--spec);transition:transform .24s var(--ease),border-color .2s var(--ease),box-shadow .24s var(--ease)}
 .suite:hover{transform:translateY(-2px);border-color:var(--bd-hi)}
 .suite.on{border-color:var(--lh);box-shadow:0 0 0 2px color-mix(in srgb,var(--lh) 32%,transparent)}
-.suite b.big{display:block;font-size:15px;color:var(--lh);margin:3px 0}
-.suite .stitle{font-weight:700;font-size:14px;line-height:1.3}
+.suite b.big{display:block;font-size:12.5px;font-weight:700;color:var(--lh);margin:2px 0 4px}
+.suite .stitle{font-weight:800;font-size:15.5px;line-height:1.25;color:var(--fg)}
 .suite .ssub{font-size:12px;color:var(--mut);display:block;margin-top:2px}
 .suite-detail{margin-top:14px;padding:16px;border-radius:16px;border:1px dashed var(--bd);background:color-mix(in srgb,var(--card) 70%,transparent)}
 .proj{display:flex;flex-direction:column;justify-content:space-between;gap:12px}
@@ -482,7 +482,7 @@ input[type=range]{width:100%;accent-color:var(--ac)}
 <div class="suite-detail">
 <div class="row"><b style="min-width:110px">Architecture</b><span class="n">3-way reconciliation across Silver ODS, Gold Compliance Marts and the Jocata PostgreSQL RDS, verifying full-load and incremental pushes across customer, account, address, KYC and transaction tables.</span></div>
 <div class="row"><b style="min-width:110px">Checks</b><span class="n">Full-load &amp; incremental record pushes, customer/account/KYC table parity, gross liability totals, co-borrower coalescing, column &amp; LOB-level profiling.</span></div>
-<div class="row"><b style="min-width:110px">Impact</b><span class="n">Audited 4.6M+ customer keys across 16 channels with zero duplicate keys and zero variance at release; co-borrower coalescing lifted income completeness 10.37%.</span></div>
+<div class="row"><b style="min-width:110px">Impact</b><span class="n">Audited 4.6M+ customer keys across 16 channels with zero duplicate keys and zero variance at release; co-borrower coalescing lifted income completeness 10.37%. Directly strengthened regulatory compliance audit readiness and AML/CDD transaction-monitoring integrity by preventing silent entity drops, malformed KYC records, and false-positive compliance alerts.</span></div>
 </div>
 <p class="eyebrow" style="margin:16px 0 8px">What Breaks If Data Is Bad</p>
 <div class="chk2">
@@ -498,7 +498,7 @@ input[type=range]{width:100%;accent-color:var(--ac)}
 <section id="pipeline"><span class="eyebrow">Medallion Architecture</span><h2>Where each quality gate runs</h2><p class="sub">Bronze → Silver → Gold → BI, color-coded by layer.</p>
 <div class="flowgrid reveal" id="fl"></div></section>
 
-<section id="projects"><span class="eyebrow">Case studies</span><h2>Key projects</h2><p class="sub" style="margin-bottom:28px">Structured by Scope, Approach &amp; Results — system and platform names generalized.</p>
+<section id="projects"><span class="eyebrow">Case studies</span><h2 style="margin-bottom:24px">Key projects</h2>
 <div class="g g3">
 <div class="card proj reveal featured" style="isolation:isolate">
 <div>
@@ -763,20 +763,21 @@ function renderReports3(){const rows=REPORTS3.map(r=>{const pct=(97+Math.random(
 $('#runlog3').insertAdjacentHTML('beforeend',`<p class="eyebrow" style="margin:14px 0 8px">Report-Wise Breakdown (Representative Categories)</p><div style="overflow-x:auto"><table><tr><th>Report Category</th><th>Reports/Day</th><th>Suppressed</th><th>For Review</th></tr>${rows}</table></div>`)}
 const DEFECTS3=[['Date century bug','A date field parsed into the wrong century — a 2-digit year resolved to 2108 instead of 2008'],['Missing column','A regulatory ID column present in the source dump but absent after Lakehouse ingestion'],['Encoding mismatch','A text field decoded differently between the source and Lakehouse copies'],['Amount tranche gap','An allocated-amount column showing a calculation gap at the tranche level']];
 function renderDefects3(){$('#runlog3').insertAdjacentHTML('beforeend',`<p class="eyebrow" style="margin:14px 0 8px">Sample Defect Types Surfaced</p><div class="chk2">${DEFECTS3.map(d=>`<div class="it"><div class="ic">✓</div><div><b>${d[0]}</b><p class="n" style="margin:4px 0 0">${d[1]}</p></div></div>`).join('')}</div>`)}
-function runDemo3(cb){const log=$('#runlog3');log.innerHTML='';$('#rlwrap3').style.maxHeight='1800px';let i=0,total=0;
-(function next(){if(i>=RUN_STEPS3.length){$('#runlog3').insertAdjacentHTML('beforeend',`<p class="n" style="margin:10px 0 0;font-weight:700;color:var(--ac)">Total automated run: ~${total}s (modeled stage timings) · replaces ≈ 3 people × 1 full day manually</p>`);renderReports3();renderDefects3();cb();return}
+function runDemo3(cb){const log=$('#runlog3');log.innerHTML='';$('#rlwrap3').style.maxHeight='1800px';let i=0;
+(function next(){if(i>=RUN_STEPS3.length){$('#runlog3').insertAdjacentHTML('beforeend',`<p class="n" style="margin:10px 0 0;font-weight:700;color:var(--ac)">Automated run complete · replaces ≈ 3 people × 1 full day manually</p>`);renderReports3();renderDefects3();cb();return}
 const s=RUN_STEPS3[i],div=document.createElement('div');div.className='logstep';div.innerHTML=`<div class="ic2">${s.ic}</div><div><b style="font-size:13.5px">${s.label}</b></div>`;log.appendChild(div);
-setTimeout(()=>{div.classList.add('done');total+=s.dur;div.querySelector('b').insertAdjacentHTML('afterend',`<p class="n" style="margin:2px 0 0">${s.done} <span style="color:var(--ac);font-weight:700">· ~${s.dur}s</span></p>`);i++;next()},550)})()}
+setTimeout(()=>{div.classList.add('done');div.querySelector('b').insertAdjacentHTML('afterend',`<p class="n" style="margin:2px 0 0">${s.done}</p>`);i++;next()},550)})()}
 $('#simBtn3').onclick=()=>{if(simBusy3)return;simBusy3=true;runDemo3(()=>{fun3();simBusy3=false})};
 const RUN_STEPS4=[
 {ic:'🏦',label:'Pulling data from 4 Lending Systems &amp; 16 Channels…',done:'Silver ODS refreshed across all platforms',dur:10},
 {ic:'🧮',label:'Validating transformation logic end to end…',done:'Gold Compliance Mart tables rebuilt',dur:18},
 {ic:'🔗',label:'Running role-based join &amp; parity checks…',done:'Customer, account, address &amp; KYC tables cross-checked',dur:12},
+{ic:'⚖️',label:'Validating key AML / CDD compliance rules…',done:'Checked KYC/ID completeness, beneficial-ownership roles, sentinel dates &amp; negative values aligned to PMLA/RBI guidelines — 115 anomalies captured',dur:11},
 {ic:'🧾',label:'Reconciling gross liability &amp; co-borrower income…',done:'Exact-decimal gross liability reconciled; income completeness recalculated',dur:9},
 {ic:'🛰️',label:'Verifying 3-way parity against the compliance engine…',done:'Full load &amp; incremental push confirmed, zero variance',dur:7}
 ];
 function renderDefects4(){const D=[['Mostly-null columns',93],['Pattern violations (malformed IDs)',15],['Sentinel / placeholder dates',5],['Negative values',2]];
-$('#runlog4').insertAdjacentHTML('beforeend',`<p class="eyebrow" style="margin:14px 0 8px">115 Anomalies, By Category</p>`+D.map(d=>`<div class="row"><b style="min-width:190px;font-size:13px">${d[0]}</b><div class="bar"><i class="ac" style="width:${d[1]/95*100}%"></i></div><span style="min-width:30px;text-align:right">${d[1]}</span></div>`).join(''))}
+$('#runlog4').insertAdjacentHTML('beforeend',`<p class="eyebrow" style="margin:14px 0 2px">115 Anomalies, By Category</p><p class="n" style="margin:0 0 8px">Captured during AML/CDD compliance-rule &amp; data-quality profiling across all 4 lending platforms.</p>`+D.map(d=>`<div class="row"><b style="min-width:190px;font-size:13px">${d[0]}</b><div class="bar"><i class="ac" style="width:${d[1]/95*100}%"></i></div><span style="min-width:30px;text-align:right">${d[1]}</span></div>`).join(''))}
 function runDemo4(cb){const log=$('#runlog4');log.innerHTML='';$('#rlwrap4').style.maxHeight='1800px';let i=0,total=0;
 (function next(){if(i>=RUN_STEPS4.length){$('#runlog4').insertAdjacentHTML('beforeend',`<p class="n" style="margin:10px 0 0;font-weight:700;color:var(--ac)">Audit complete · 4.6M+ keys reconciled, zero variance at release</p>`);renderDefects4();cb();return}
 const s=RUN_STEPS4[i],div=document.createElement('div');div.className='logstep';div.innerHTML=`<div class="ic2">${s.ic}</div><div><b style="font-size:13.5px">${s.label}</b></div>`;log.appendChild(div);
