@@ -1,4 +1,4 @@
-:HL["/ojas-mahalle-portfolio/_next/static/chunks/0zmw8wo50om0f.css","style"]
+:HL["/ojas-mahalle-portfolio/_next/static/chunks/07t-4vhar2g5f.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"5IuaHk74oKB0_xLpK1O-H","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"hiIVxVRm6SIOT92COM_0r","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

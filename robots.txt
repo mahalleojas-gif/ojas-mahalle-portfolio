@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mahalleojas-gif.github.io/ojas-mahalle-portfolio/sitemap.xml
