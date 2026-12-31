@@ -1,4 +1,4 @@
 :HL["/ojas-mahalle-portfolio/_next/static/chunks/0m7aueh4cw9-e.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"K2-MD1349vT_czvVs5EQh","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"oqXUcjQS2sXDqX_VSjqUn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
