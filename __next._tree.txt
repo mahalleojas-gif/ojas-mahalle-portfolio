@@ -1,4 +1,4 @@
 :HL["/ojas-mahalle-portfolio/_next/static/chunks/3zj9a2wu2_2s5.css","style"]
 :HC["/",""]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"pDfEMwb8CVlrdq90nV0OM","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"YA3OBrISMoAqFmOWuF72d","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
