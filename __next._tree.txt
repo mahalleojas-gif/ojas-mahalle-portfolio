@@ -1,0 +1,3 @@
+:HL["/ojas-mahalle-portfolio/_next/static/chunks/0q_wbtvlxbeek.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"2vqDEql_Uq_wSLhGe3Zq5","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

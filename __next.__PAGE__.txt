@@ -1,0 +1,23 @@
+1:"$Sreact.fragment"
+2:"/ojas-mahalle-portfolio/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+8:"/ojas-mahalle-portfolio/_next/static/chunks/0eb96qm7yeo8u.js"
+9:I[64234,["$2","$8"],"default"]
+a:I[97367,["$2"],"OutletBoundary"]
+b:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[97367,["$2"],"$e"]
+10:"MetadataBoundary"
+11:I[97367,["$2"],"$10"]
+:HL["/ojas-mahalle-portfolio/_next/static/chunks/0q_wbtvlxbeek.css","style"]
+6:X
+7:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L9",null,{}],[["$","script","script-0",{"src":"/ojas-mahalle-portfolio/_next/static/chunks/0eb96qm7yeo8u.js","async":true}]],["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":"$@d","v":null,"s":"$6"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/ojas-mahalle-portfolio/_next/static/chunks/0q_wbtvlxbeek.css","precedence":"next"}],["$","script","script-0",{"src":"/ojas-mahalle-portfolio/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","link",null,{"rel":"icon","type":"image/svg+xml","href":"/ojas-mahalle-portfolio/icon.svg"}]}],["$","body",null,{"className":"min-h-screen antialiased","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$Lf",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Ojas Mahalle · Data QA & ETL Automation Engineer"}],["$","meta","1",{"name":"description","content":"8+ years across Databricks Lakehouse data quality, BI data observability, financial reporting validation, and BFSI regulatory compliance. Interactive simulators & 548-finding sanitized RCA vault."}],["$","meta","2",{"property":"og:title","content":"Ojas Mahalle · Data QA & ETL Automation Engineer"}],["$","meta","3",{"property":"og:description","content":"Interactive Data QA Portfolio: 4,000+ Lakehouse tables, 70+ daily reports, 20+ Power BI dashboards & 548-finding sanitized RCA vault."}],["$","meta","4",{"property":"og:url","content":"https://mahalleojas-gif.github.io/ojas-mahalle-portfolio/"}],["$","meta","5",{"property":"og:image","content":"https://mahalleojas-gif.github.io/ojas-mahalle-portfolio/og-image.png"}],["$","meta","6",{"property":"og:image:width","content":"1200"}],["$","meta","7",{"property":"og:image:height","content":"630"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"Ojas Mahalle · Data QA & ETL Automation Engineer"}],["$","meta","11",{"name":"twitter:description","content":"Interactive Data QA Portfolio: 4,000+ Lakehouse tables, 70+ daily reports, 20+ Power BI dashboards & 548-finding sanitized RCA vault."}],["$","meta","12",{"name":"twitter:image","content":"https://mahalleojas-gif.github.io/ojas-mahalle-portfolio/og-image.png"}],["$","meta","13",{"name":"twitter:image:width","content":"1200"}],["$","meta","14",{"name":"twitter:image:height","content":"630"}]]}]}],null]}],null]}],"p":"$@12","v":null,"s":"$6"}},"u":"$@13","b":"2vqDEql_Uq_wSLhGe3Zq5"}
+c:null
+6:300
+13:true
+6:C
+5:"$undefined"
+12:"$undefined"
+d:"$undefined"
